@@ -11,8 +11,8 @@ The chart shows the number of projects in each category. Star badges are live; G
 ```mermaid
 xychart-beta horizontal
     x-axis "Category" ["AI", "Architecture", "Backend", "Database", "DevOps", "Document", "Environment", "Frontend", "Mobile", "Quality Assurance", "Reference", "Security", "Utils"]
-    y-axis "Repositories" 0 --> 68
-    bar [68, 4, 17, 13, 11, 8, 1, 20, 8, 11, 3, 4, 23]
+    y-axis "Repositories" 0 --> 78
+    bar [78, 4, 18, 13, 13, 8, 1, 23, 8, 12, 3, 6, 28]
 ```
 
 ## Categories
@@ -21,7 +21,7 @@ xychart-beta horizontal
 
 <a id="ai"></a>
 <details open>
-<summary>AI (68)</summary>
+<summary>AI (78)</summary>
 
 #### Agent
 
@@ -35,6 +35,7 @@ xychart-beta horizontal
 - [NodeTool](https://github.com/nodetool-ai/nodetool) — ![Latest tag](https://img.shields.io/github/v/tag/nodetool-ai/nodetool) ![Latest release](https://img.shields.io/github/v/release/nodetool-ai/nodetool) ⭐ 650 — Create Workspace
 - [SlopCamera](https://github.com/hraness/slopcamera) — ![Latest tag](https://img.shields.io/github/v/tag/hraness/slopcamera) ![Latest release](https://img.shields.io/github/v/release/hraness/slopcamera) ⭐ 7 — Make images, diagrams, animation, 3D scenes and Video (archived - no longer maintained)
 - [Code Motion](https://github.com/bytepatterns/code-motion) — ![Latest tag](https://img.shields.io/github/v/tag/bytepatterns/code-motion) ![Latest release](https://img.shields.io/github/v/release/bytepatterns/code-motion) ⭐ 0 — Algorithm explainer reels drawn entirely in code
+- [OpenAgents](https://github.com/openagents-org/openagents) — ![Latest tag](https://img.shields.io/github/v/tag/openagents-org/openagents) ![Latest release](https://img.shields.io/github/v/release/openagents-org/openagents) ![GitHub stars](https://img.shields.io/github/stars/openagents-org/openagents?style=flat) — Open source collaboration workspace where multiple AI agents and humans work together
 
 #### Coding
 
@@ -54,6 +55,8 @@ xychart-beta horizontal
 - [Awesome Spec-Driven Development](https://github.com/Engineering4AI/awesome-spec-driven-development) — ![Latest tag](https://img.shields.io/github/v/tag/Engineering4AI/awesome-spec-driven-development) ![Latest release](https://img.shields.io/github/v/release/Engineering4AI/awesome-spec-driven-development) ⭐ 329 — Curated list of awesome resources for spec-driven development (SDD)
 - [Opencastle](https://github.com/monkilabs/opencastle) — ![Latest tag](https://img.shields.io/github/v/tag/monkilabs/opencastle) ![Latest release](https://img.shields.io/github/v/release/monkilabs/opencastle) ⭐ 81
 - [Lastlight](https://github.com/nearform/lastlight) — ![Latest tag](https://img.shields.io/github/v/tag/nearform/lastlight) ![Latest release](https://img.shields.io/github/v/release/nearform/lastlight) ⭐ 48 — AI Software Factory
+- [Aider](https://github.com/Aider-AI/aider) — ![Latest tag](https://img.shields.io/github/v/tag/Aider-AI/aider) ![Latest release](https://img.shields.io/github/v/release/Aider-AI/aider) ![GitHub stars](https://img.shields.io/github/stars/Aider-AI/aider?style=flat) — AI pair programming in your terminal
+- [Cline](https://github.com/cline/cline) — ![Latest tag](https://img.shields.io/github/v/tag/cline/cline) ![Latest release](https://img.shields.io/github/v/release/cline/cline) ![GitHub stars](https://img.shields.io/github/stars/cline/cline?style=flat) — Autonomous coding agent as an SDK, IDE extension, or CLI assistant
 
 #### Education
 
@@ -69,6 +72,10 @@ xychart-beta horizontal
 - [Aula](https://github.com/luumlabs/aula) — ![Latest tag](https://img.shields.io/github/v/tag/luumlabs/aula) ![Latest release](https://img.shields.io/github/v/release/luumlabs/aula) ⭐ 71 — Free, open-source AI tutor and study app that turns notes, slides, and past exams into lessons, quizzes, flashcards, and mock exams, working with ChatGPT, Claude, or a local LLM
 - [LookatStudy](https://github.com/Kaiji-Z/LookatStudy) — ![Latest tag](https://img.shields.io/github/v/tag/Kaiji-Z/LookatStudy) ![Latest release](https://img.shields.io/github/v/release/Kaiji-Z/LookatStudy) ⭐ 14 — Turns any GitHub repo into a Duolingo-style course with an AI tutor, per-concept mastery tracking (BKT), and spaced repetition, running 100% locally with your own LLM key
 - [Clariqo](https://github.com/chaitanya9560/Clariqo) — ![Latest tag](https://img.shields.io/github/v/tag/chaitanya9560/Clariqo) ![Latest release](https://img.shields.io/github/v/release/chaitanya9560/Clariqo) ⭐ 1 — AI study workspace built with Next.js and TypeScript: PDF chat, quizzes, flashcards, mind maps, and personalised study plans, powered by Groq and Supabase
+- [Codemm](https://github.com/iignaite/Codemm) — ![Latest tag](https://img.shields.io/github/v/tag/iignaite/Codemm) ![Latest release](https://img.shields.io/github/v/release/iignaite/Codemm) ![GitHub stars](https://img.shields.io/github/stars/iignaite/Codemm?style=flat) — Desktop app for learning any language or framework step by step, with your own coding agent as the tutor
+- [Masar X](https://github.com/Masar-X/Masar-x) — ![Latest tag](https://img.shields.io/github/v/tag/Masar-X/Masar-x) ![Latest release](https://img.shields.io/github/v/release/Masar-X/Masar-x) ![GitHub stars](https://img.shields.io/github/stars/Masar-X/Masar-x?style=flat) — Bilingual (English/Arabic) AI-powered study platform for university students with materials, quizzes, and an AI tutor (Next.js, Supabase, Electron, Expo)
+- [SpeakGenie AI Tutor](https://github.com/CipherCraze/SpeakGenie-AI-Tutor) — ![Latest tag](https://img.shields.io/github/v/tag/CipherCraze/SpeakGenie-AI-Tutor) ![Latest release](https://img.shields.io/github/v/release/CipherCraze/SpeakGenie-AI-Tutor) ![GitHub stars](https://img.shields.io/github/stars/CipherCraze/SpeakGenie-AI-Tutor?style=flat) — AI-powered English learning platform with voice interaction, roleplay scenarios, and multi-language support (React, TypeScript, Convex, Google Generative AI)
+- [Sprigo](https://github.com/ozerozdas/sprigo) — ![Latest tag](https://img.shields.io/github/v/tag/ozerozdas/sprigo) ![Latest release](https://img.shields.io/github/v/release/ozerozdas/sprigo) ![GitHub stars](https://img.shields.io/github/stars/ozerozdas/sprigo?style=flat) — Local-first desktop language-learning app with lessons, stories, and conversation practice generated by an AI model running on your own machine
 
 #### Gateway
 
@@ -85,6 +92,7 @@ xychart-beta horizontal
 - [GPT4All](https://github.com/nomic-ai/gpt4all) — ![Latest tag](https://img.shields.io/github/v/tag/nomic-ai/gpt4all) ![Latest release](https://img.shields.io/github/v/release/nomic-ai/gpt4all) ⭐ 77,328
 - [LocalAI](https://github.com/mudler/LocalAI) — ![Latest tag](https://img.shields.io/github/v/tag/mudler/LocalAI) ![Latest release](https://img.shields.io/github/v/release/mudler/LocalAI) ⭐ 50,496
 - [LM Studio](https://github.com/lmstudio-ai/lms) — ![Latest tag](https://img.shields.io/github/v/tag/lmstudio-ai/lms) ![Latest release](https://img.shields.io/github/v/release/lmstudio-ai/lms) ⭐ 5,445
+- [Pollinations](https://github.com/pollinations/pollinations) — ![Latest tag](https://img.shields.io/github/v/tag/pollinations/pollinations) ![Latest release](https://img.shields.io/github/v/release/pollinations/pollinations) ![GitHub stars](https://img.shields.io/github/stars/pollinations/pollinations?style=flat) — Open-source generative AI platform providing APIs for text, image, audio, video, 3D, and embeddings
 
 #### Harness
 
@@ -93,6 +101,7 @@ xychart-beta horizontal
 - [Awesome Harness Engineering](https://github.com/walkinglabs/awesome-harness-engineering) — ![Latest tag](https://img.shields.io/github/v/tag/walkinglabs/awesome-harness-engineering) ![Latest release](https://img.shields.io/github/v/release/walkinglabs/awesome-harness-engineering) ⭐ 4,779 — Awesome tools & guides for harness engineering
 - [Opencrabs](https://github.com/opencrabs/opencrabs) — ![Latest tag](https://img.shields.io/github/v/tag/opencrabs/opencrabs) ![Latest release](https://img.shields.io/github/v/release/opencrabs/opencrabs) ⭐ 1,031 — The all-in-one AI agent
 - [Har](https://github.com/os-factory/har) — ![Latest tag](https://img.shields.io/github/v/tag/os-factory/har) ![Latest release](https://img.shields.io/github/v/release/os-factory/har) ⭐ 135 — Software factory workflows 
+- [Oh My Hermes](https://github.com/rlaope/oh-my-hermes) — ![Latest tag](https://img.shields.io/github/v/tag/rlaope/oh-my-hermes) ![Latest release](https://img.shields.io/github/v/release/rlaope/oh-my-hermes) ![GitHub stars](https://img.shields.io/github/stars/rlaope/oh-my-hermes?style=flat) — Operating layer for Hermes Agent that runs parallel AI coworkers, each with its own skill and model
 
 #### Personal AI Assistant
 
@@ -107,6 +116,7 @@ xychart-beta horizontal
 - [Business Analysis Skills](https://github.com/45ck/business-analysis-skills) — ![Latest tag](https://img.shields.io/github/v/tag/45ck/business-analysis-skills) ![Latest release](https://img.shields.io/github/v/release/45ck/business-analysis-skills) ⭐ 63 — Platform-neutral skill pack for business analysis, requirements discovery, elicitation, workflows, and quality checks
 - [Remotion Skill](https://github.com/Westleighinauspicious5506/agent-skill-remotion-motion-graphics) — ![Latest tag](https://img.shields.io/github/v/tag/Westleighinauspicious5506/agent-skill-remotion-motion-graphics) ![Latest release](https://img.shields.io/github/v/release/Westleighinauspicious5506/agent-skill-remotion-motion-graphics) ⭐ 2 — Build kinetic-typography and logo promos as code with Remotion
 - [Agent Skills](https://github.com/Emmraan/agent-skills) — ![Latest tag](https://img.shields.io/github/v/tag/Emmraan/agent-skills) ![Latest release](https://img.shields.io/github/v/release/Emmraan/agent-skills) ⭐ 1 — Collection of 180+ portable SKILL.md capability modules for AI agents
+- [Diagram Design](https://github.com/cathrynlavery/diagram-design) — ![Latest tag](https://img.shields.io/github/v/tag/cathrynlavery/diagram-design) ![Latest release](https://img.shields.io/github/v/release/cathrynlavery/diagram-design) ![GitHub stars](https://img.shields.io/github/stars/cathrynlavery/diagram-design?style=flat) — Agent skill for editorial diagram design across 52 diagram types, outputting self-contained HTML and SVG
 - [Requirements Elicitation Skill](https://github.com/EchoAran/requirements-elicitation-skill) — ![Latest tag](https://img.shields.io/github/v/tag/EchoAran/requirements-elicitation-skill) ![Latest release](https://img.shields.io/github/v/release/EchoAran/requirements-elicitation-skill) ⭐ 0 — Stateful, adaptive requirements interviews that turn vague ideas into traceable requirement artifacts
 
 #### UI
@@ -141,7 +151,7 @@ xychart-beta horizontal
 
 <a id="backend"></a>
 <details open>
-<summary>Backend (17)</summary>
+<summary>Backend (18)</summary>
 
 - [Laravel](https://github.com/laravel/laravel) — ![Latest tag](https://img.shields.io/github/v/tag/laravel/laravel) ![Latest release](https://img.shields.io/github/v/release/laravel/laravel) ⭐ 85,430
 - [Nest](https://github.com/nestjs/nest) — ![Latest tag](https://img.shields.io/github/v/tag/nestjs/nest) ![Latest release](https://img.shields.io/github/v/release/nestjs/nest) ⭐ 77,159
@@ -157,6 +167,10 @@ xychart-beta horizontal
 - [Redwood](https://github.com/redwoodjs/graphql) — ![Latest tag](https://img.shields.io/github/v/tag/redwoodjs/graphql) ![Latest release](https://img.shields.io/github/v/release/redwoodjs/graphql) ⭐ 17,587
 - [Feathers](https://github.com/feathersjs/feathers) — ![Latest tag](https://img.shields.io/github/v/tag/feathersjs/feathers) ![Latest release](https://img.shields.io/github/v/release/feathersjs/feathers) ⭐ 15,258
 - [Yii](https://github.com/yiisoft/yii2) — ![Latest tag](https://img.shields.io/github/v/tag/yiisoft/yii2) ![Latest release](https://img.shields.io/github/v/release/yiisoft/yii2) ⭐ 14,280
+
+#### E-commerce
+
+- [Openship](https://github.com/openshiporg/openship) — ![Latest tag](https://img.shields.io/github/v/tag/openshiporg/openship) ![Latest release](https://img.shields.io/github/v/release/openshiporg/openship) ![GitHub stars](https://img.shields.io/github/stars/openshiporg/openship?style=flat) — Open source order router connecting sales channels to fulfillment, built on Next.js and Keystone.js
 
 #### Headless CMS
 
@@ -196,7 +210,7 @@ xychart-beta horizontal
 
 <a id="devops"></a>
 <details open>
-<summary>DevOps (11)</summary>
+<summary>DevOps (13)</summary>
 
 - [Caddy](https://github.com/caddyserver/caddy) — ![Latest tag](https://img.shields.io/github/v/tag/caddyserver/caddy) ![Latest release](https://img.shields.io/github/v/release/caddyserver/caddy) ⭐ 79,383
 - [PM2](https://github.com/Unitech/pm2) — ![Latest tag](https://img.shields.io/github/v/tag/Unitech/pm2) ![Latest release](https://img.shields.io/github/v/release/Unitech/pm2) ⭐ 43,340
@@ -212,9 +226,17 @@ xychart-beta horizontal
 
 - [Backstage](https://github.com/backstage/backstage) — ![Latest tag](https://img.shields.io/github/v/tag/backstage/backstage) ![Latest release](https://img.shields.io/github/v/release/backstage/backstage) ⭐ 34,900 — Open-source framework for building developer portals with a software catalog, templates, TechDocs, and plugins.
 
+#### Diagram
+
+- [Homelab Diagram](https://github.com/Goblinmine/homelab-diagram) — ![Latest tag](https://img.shields.io/github/v/tag/Goblinmine/homelab-diagram) ![Latest release](https://img.shields.io/github/v/release/Goblinmine/homelab-diagram) ![GitHub stars](https://img.shields.io/github/stars/Goblinmine/homelab-diagram?style=flat) — Renders an r/homelab-style network diagram from a YAML inventory (Python to SVG/PNG); layout is hand-placed for the author's network
+
 #### Framework
 
 - [oclif](https://github.com/oclif/oclif) — ![Latest tag](https://img.shields.io/github/v/tag/oclif/oclif) ![Latest release](https://img.shields.io/github/v/release/oclif/oclif) ⭐ 9,610 — CLI framework for generating, building, and releasing command-line tools in Node.js.
+
+#### Web Server
+
+- [Nginx UI](https://github.com/0xjacky/nginx-ui) — ![Latest tag](https://img.shields.io/github/v/tag/0xjacky/nginx-ui) ![Latest release](https://img.shields.io/github/v/release/0xjacky/nginx-ui) ![GitHub stars](https://img.shields.io/github/stars/0xjacky/nginx-ui?style=flat) — Web UI for managing Nginx servers, configs and certificates
 
 </details>
 
@@ -245,7 +267,11 @@ xychart-beta horizontal
 
 <a id="frontend"></a>
 <details open>
-<summary>Frontend (20)</summary>
+<summary>Frontend (23)</summary>
+
+#### Build Tool
+
+- [esbuild](https://github.com/evanw/esbuild) — ![Latest tag](https://img.shields.io/github/v/tag/evanw/esbuild) ![Latest release](https://img.shields.io/github/v/release/evanw/esbuild) ![GitHub stars](https://img.shields.io/github/stars/evanw/esbuild?style=flat) — An extremely fast JavaScript and CSS bundler for web development.
 
 #### UI
 
@@ -269,6 +295,8 @@ xychart-beta horizontal
 - [Prime](https://github.com/primefaces/primereact) — ![Latest tag](https://img.shields.io/github/v/tag/primefaces/primereact) ![Latest release](https://img.shields.io/github/v/release/primefaces/primereact) ⭐ 8,314
 - [One](https://github.com/onejs/one) — ![Latest tag](https://img.shields.io/github/v/tag/onejs/one) ![Latest release](https://img.shields.io/github/v/release/onejs/one) ⭐ 4,635
 - [AffectUI](https://github.com/flohoeller/affectui) — ![Latest tag](https://img.shields.io/github/v/tag/flohoeller/affectui) ![Latest release](https://img.shields.io/github/v/release/flohoeller/affectui) ⭐ 921
+- [Codicons](https://github.com/microsoft/vscode-codicons) — ![Latest tag](https://img.shields.io/github/v/tag/microsoft/vscode-codicons) ![Latest release](https://img.shields.io/github/v/release/microsoft/vscode-codicons) ![GitHub stars](https://img.shields.io/github/stars/microsoft/vscode-codicons?style=flat) — Visual Studio Code icon set converted into an icon font
+- [VSCode Icons](https://github.com/vscode-icons/vscode-icons) — ![Latest tag](https://img.shields.io/github/v/tag/vscode-icons/vscode-icons) ![Latest release](https://img.shields.io/github/v/release/vscode-icons/vscode-icons) ![GitHub stars](https://img.shields.io/github/stars/vscode-icons/vscode-icons?style=flat) — VS Code extension that adds file and folder icon themes
 
 </details>
 
@@ -297,7 +325,7 @@ xychart-beta horizontal
 
 <a id="quality-assurance"></a>
 <details open>
-<summary>Quality Assurance (11)</summary>
+<summary>Quality Assurance (12)</summary>
 
 #### Application Performance Monitoring
 
@@ -310,6 +338,7 @@ xychart-beta horizontal
 - [Sentry](https://github.com/getsentry/sentry) — ![Latest tag](https://img.shields.io/github/v/tag/getsentry/sentry) ![Latest release](https://img.shields.io/github/v/release/getsentry/sentry) ⭐ 45,851
 - [Jest](https://github.com/jestjs/jest) — ![Latest tag](https://img.shields.io/github/v/tag/jestjs/jest) ![Latest release](https://img.shields.io/github/v/release/jestjs/jest) ⭐ 45,485
 - [Zod](https://github.com/colinhacks/zod) — ![Latest tag](https://img.shields.io/github/v/tag/colinhacks/zod) ![Latest release](https://img.shields.io/github/v/release/colinhacks/zod) ⭐ 44,384
+- [Polly.JS](https://github.com/Netflix/pollyjs) — ![Latest tag](https://img.shields.io/github/v/tag/Netflix/pollyjs) ![Latest release](https://img.shields.io/github/v/release/Netflix/pollyjs) ![GitHub stars](https://img.shields.io/github/stars/Netflix/pollyjs?style=flat) — Record, replay, and stub HTTP interactions for deterministic JavaScript tests
 
 #### Load Testing
 
@@ -336,7 +365,9 @@ xychart-beta horizontal
 
 <a id="security"></a>
 <details open>
-<summary>Security (4)</summary>
+<summary>Security (6)</summary>
+
+- [Ciphey](https://github.com/bee-san/Ciphey) — ![Latest tag](https://img.shields.io/github/v/tag/bee-san/Ciphey) ![Latest release](https://img.shields.io/github/v/release/bee-san/Ciphey) ![GitHub stars](https://img.shields.io/github/stars/bee-san/Ciphey?style=flat) — Automated decryption tool using AI and natural language processing
 
 #### Access Proxy
 
@@ -347,6 +378,10 @@ xychart-beta horizontal
 - [Vaultwarden](https://github.com/dani-garcia/vaultwarden) — ![Latest tag](https://img.shields.io/github/v/tag/dani-garcia/vaultwarden) ![Latest release](https://img.shields.io/github/v/release/dani-garcia/vaultwarden) ⭐ 71,148
 - [Passbolt](https://github.com/passbolt/passbolt_api) — ![Latest tag](https://img.shields.io/github/v/tag/passbolt/passbolt_api) ![Latest release](https://img.shields.io/github/v/release/passbolt/passbolt_api) ⭐ 6,241
 
+#### Secret Management
+
+- [Infisical](https://github.com/Infisical/infisical) — ![Latest tag](https://img.shields.io/github/v/tag/Infisical/infisical) ![Latest release](https://img.shields.io/github/v/release/Infisical/infisical) ![GitHub stars](https://img.shields.io/github/stars/Infisical/infisical?style=flat) — Open-source platform for securing secrets, certificates, access, and AI agents
+
 #### Static Application Security Testing (SAST)
 
 - [Semgrep](https://github.com/semgrep/semgrep) — ![Latest tag](https://img.shields.io/github/v/tag/semgrep/semgrep) ![Latest release](https://img.shields.io/github/v/release/semgrep/semgrep) ⭐ 17,881
@@ -355,7 +390,7 @@ xychart-beta horizontal
 
 <a id="utils"></a>
 <details open>
-<summary>Utils (23)</summary>
+<summary>Utils (28)</summary>
 
 - [n8n](https://github.com/n8n-io/n8n) — ![Latest tag](https://img.shields.io/github/v/tag/n8n-io/n8n) ![Latest release](https://img.shields.io/github/v/release/n8n-io/n8n) ⭐ 211,727
 - [Oh My Zsh](https://github.com/ohmyzsh/ohmyzsh) — ![Latest tag](https://img.shields.io/github/v/tag/ohmyzsh/ohmyzsh) ![Latest release](https://img.shields.io/github/v/release/ohmyzsh/ohmyzsh) ⭐ 190,787
@@ -375,12 +410,29 @@ xychart-beta horizontal
 - [PptxGenJS](https://github.com/gitbrent/PptxGenJS) — ![Latest tag](https://img.shields.io/github/v/tag/gitbrent/PptxGenJS) ![Latest release](https://img.shields.io/github/v/release/gitbrent/PptxGenJS) ⭐ 6,396
 - [MailTrap](https://github.com/mailtrap/mailtrap-nodejs) — ![Latest tag](https://img.shields.io/github/v/tag/mailtrap/mailtrap-nodejs) ![Latest release](https://img.shields.io/github/v/release/mailtrap/mailtrap-nodejs) ⭐ 120
 
+#### API Client
+
+- [Blitz](https://github.com/h3ma209/Blitz) — ![Latest tag](https://img.shields.io/github/v/tag/h3ma209/Blitz) ![Latest release](https://img.shields.io/github/v/release/h3ma209/Blitz) ![GitHub stars](https://img.shields.io/github/stars/h3ma209/Blitz?style=flat) — Lightweight, local-first Postman alternative written in Rust, supporting REST, GraphQL, gRPC, and WebSocket
+
 #### Motion
 
 - [Motion](https://github.com/motiondivision/motion) — ![Latest tag](https://img.shields.io/github/v/tag/motiondivision/motion) ![Latest release](https://img.shields.io/github/v/release/motiondivision/motion) ⭐ 35,439 — Animation library for React
 - [TiXL](https://github.com/tixl3d/tixl) — ![Latest tag](https://img.shields.io/github/v/tag/tixl3d/tixl) ![Latest release](https://img.shields.io/github/v/release/tixl3d/tixl) ⭐ 5,197 — create realtime motion graphics.
 - [Rendiv](https://github.com/thecodacus/rendiv) — ![Latest tag](https://img.shields.io/github/v/tag/thecodacus/rendiv) ![Latest release](https://img.shields.io/github/v/release/thecodacus/rendiv) ⭐ 169 — Editor built for AI #typescript
 - [VOS](https://github.com/vosjs/vos) — ![Latest tag](https://img.shields.io/github/v/tag/vosjs/vos) ![Latest release](https://img.shields.io/github/v/release/vosjs/vos) ⭐ 8 — Programmatic video engine
+
+#### Point of Sale
+
+- [FloCafe](https://github.com/FreeOpenSourcePOS/FloCafe) — ![Latest tag](https://img.shields.io/github/v/tag/FreeOpenSourcePOS/FloCafe) ![Latest release](https://img.shields.io/github/v/release/FreeOpenSourcePOS/FloCafe) ![GitHub stars](https://img.shields.io/github/stars/FreeOpenSourcePOS/FloCafe?style=flat) — Free, open-source, offline-first Point of Sale for cafes, restaurants, and food businesses
+
+#### Project Management
+
+- [Timeful](https://github.com/schej-it/timeful) — ![Latest tag](https://img.shields.io/github/v/tag/schej-it/timeful) ![Latest release](https://img.shields.io/github/v/release/schej-it/timeful) ![GitHub stars](https://img.shields.io/github/stars/schej-it/timeful?style=flat) — Self-hosted scheduling platform for finding the best meeting time across groups and calendars
+- [Tuff](https://github.com/usetuff/tuff) — ![Latest tag](https://img.shields.io/github/v/tag/usetuff/tuff) ![Latest release](https://img.shields.io/github/v/release/usetuff/tuff) ![GitHub stars](https://img.shields.io/github/stars/usetuff/tuff?style=flat) — Self-hosted alternative to Linear and ClickUp with tasks, docs and chat for teams and AI agents
+
+#### Social Embeds
+
+- [FxEmbed](https://github.com/FxEmbed/FxEmbed) — ![Latest tag](https://img.shields.io/github/v/tag/FxEmbed/FxEmbed) ![Latest release](https://img.shields.io/github/v/release/FxEmbed/FxEmbed) ![GitHub stars](https://img.shields.io/github/stars/FxEmbed/FxEmbed?style=flat) — Fixes X, Twitter, and Bluesky embeds with richer media, polls, quotes, translations, and social previews
 
 #### Video
 
