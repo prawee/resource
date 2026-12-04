@@ -12,7 +12,7 @@ The chart shows the number of projects in each category. Star badges are live; G
 xychart-beta horizontal
     x-axis "Category" ["AI", "Architecture", "Backend", "Database", "DevOps", "Document", "Environment", "Frontend", "Mobile", "Quality Assurance", "Reference", "Security", "Utils"]
     y-axis "Repositories" 0 --> 78
-    bar [78, 4, 18, 13, 13, 8, 1, 23, 8, 12, 3, 6, 28]
+    bar [78, 4, 18, 13, 13, 8, 1, 23, 8, 12, 3, 6, 29]
 ```
 
 ## Categories
@@ -390,7 +390,7 @@ xychart-beta horizontal
 
 <a id="utils"></a>
 <details open>
-<summary>Utils (28)</summary>
+<summary>Utils (29)</summary>
 
 - [n8n](https://github.com/n8n-io/n8n) — ![Latest tag](https://img.shields.io/github/v/tag/n8n-io/n8n) ![Latest release](https://img.shields.io/github/v/release/n8n-io/n8n) ⭐ 211,727
 - [Oh My Zsh](https://github.com/ohmyzsh/ohmyzsh) — ![Latest tag](https://img.shields.io/github/v/tag/ohmyzsh/ohmyzsh) ![Latest release](https://img.shields.io/github/v/release/ohmyzsh/ohmyzsh) ⭐ 190,787
@@ -413,6 +413,10 @@ xychart-beta horizontal
 #### API Client
 
 - [Blitz](https://github.com/h3ma209/Blitz) — ![Latest tag](https://img.shields.io/github/v/tag/h3ma209/Blitz) ![Latest release](https://img.shields.io/github/v/release/h3ma209/Blitz) ![GitHub stars](https://img.shields.io/github/stars/h3ma209/Blitz?style=flat) — Lightweight, local-first Postman alternative written in Rust, supporting REST, GraphQL, gRPC, and WebSocket
+
+#### Encoding
+
+- [Online Tools](https://github.com/emn178/online-tools) — ![Latest tag](https://img.shields.io/github/v/tag/emn178/online-tools) ![Latest release](https://img.shields.io/github/v/release/emn178/online-tools) ![GitHub stars](https://img.shields.io/github/stars/emn178/online-tools?style=flat) — Online MD2, MD5, SHA1, SHA2, SHA512, Base64, and HTML encode/decode tools
 
 #### Motion
 
