@@ -12,7 +12,7 @@ The chart shows the number of projects in each category. Star badges are live; G
 xychart-beta horizontal
     x-axis "Category" ["AI", "Architecture", "Backend", "Database", "DevOps", "Document", "Environment", "Frontend", "Mobile", "Quality Assurance", "Reference", "Security", "Utils"]
     y-axis "Repositories" 0 --> 81
-    bar [81, 4, 18, 13, 13, 8, 1, 23, 8, 12, 3, 7, 29]
+    bar [81, 4, 18, 13, 13, 8, 1, 23, 8, 12, 3, 7, 30]
 ```
 
 ## Categories
@@ -394,7 +394,7 @@ xychart-beta horizontal
 
 <a id="utils"></a>
 <details open>
-<summary>Utils (29)</summary>
+<summary>Utils (30)</summary>
 
 - [n8n](https://github.com/n8n-io/n8n) — ![Latest tag](https://img.shields.io/github/v/tag/n8n-io/n8n) ![Latest release](https://img.shields.io/github/v/release/n8n-io/n8n) ⭐ 211,727
 - [Oh My Zsh](https://github.com/ohmyzsh/ohmyzsh) — ![Latest tag](https://img.shields.io/github/v/tag/ohmyzsh/ohmyzsh) ![Latest release](https://img.shields.io/github/v/release/ohmyzsh/ohmyzsh) ⭐ 190,787
@@ -413,6 +413,7 @@ xychart-beta horizontal
 - [Shields](https://github.com/badges/shields) — ![Latest tag](https://img.shields.io/github/v/tag/badges/shields) ![Latest release](https://img.shields.io/github/v/release/badges/shields) ⭐ 27,422
 - [PptxGenJS](https://github.com/gitbrent/PptxGenJS) — ![Latest tag](https://img.shields.io/github/v/tag/gitbrent/PptxGenJS) ![Latest release](https://img.shields.io/github/v/release/gitbrent/PptxGenJS) ⭐ 6,396
 - [MailTrap](https://github.com/mailtrap/mailtrap-nodejs) — ![Latest tag](https://img.shields.io/github/v/tag/mailtrap/mailtrap-nodejs) ![Latest release](https://img.shields.io/github/v/release/mailtrap/mailtrap-nodejs) ⭐ 120
+- [OpenCalque](https://github.com/laurent512/opencalque) — ![Latest tag](https://img.shields.io/github/v/tag/laurent512/opencalque) ![Latest release](https://img.shields.io/github/v/release/laurent512/opencalque) ![GitHub stars](https://img.shields.io/github/stars/laurent512/opencalque?style=flat) — Open-source 2D architectural editor with a Figma-like interface, a local CLI, and workflows for humans and AI agents
 
 #### API Client
 

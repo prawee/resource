@@ -1,0 +1,6 @@
+---
+name: "OpenCalque"
+category: "Utils"
+repository: "laurent512/opencalque"
+description: "Open-source 2D architectural editor with a Figma-like interface, a local CLI, and workflows for humans and AI agents"
+---
