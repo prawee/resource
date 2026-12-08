@@ -11,8 +11,8 @@ The chart shows the number of projects in each category. Star badges are live; G
 ```mermaid
 xychart-beta horizontal
     x-axis "Category" ["AI", "Architecture", "Backend", "Database", "DevOps", "Document", "Environment", "Frontend", "Mobile", "Quality Assurance", "Reference", "Security", "Utils"]
-    y-axis "Repositories" 0 --> 81
-    bar [81, 4, 18, 13, 13, 8, 1, 24, 8, 12, 3, 7, 30]
+    y-axis "Repositories" 0 --> 82
+    bar [82, 4, 18, 13, 13, 8, 1, 24, 8, 12, 3, 7, 30]
 ```
 
 ## Categories
@@ -21,7 +21,7 @@ xychart-beta horizontal
 
 <a id="ai"></a>
 <details open>
-<summary>AI (81)</summary>
+<summary>AI (82)</summary>
 
 #### Agent
 
@@ -56,6 +56,7 @@ xychart-beta horizontal
 - [Opencastle](https://github.com/monkilabs/opencastle) — ![Latest tag](https://img.shields.io/github/v/tag/monkilabs/opencastle) ![Latest release](https://img.shields.io/github/v/release/monkilabs/opencastle) ⭐ 81
 - [Lastlight](https://github.com/nearform/lastlight) — ![Latest tag](https://img.shields.io/github/v/tag/nearform/lastlight) ![Latest release](https://img.shields.io/github/v/release/nearform/lastlight) ⭐ 48 — AI Software Factory
 - [Aider](https://github.com/Aider-AI/aider) — ![Latest tag](https://img.shields.io/github/v/tag/Aider-AI/aider) ![Latest release](https://img.shields.io/github/v/release/Aider-AI/aider) ![GitHub stars](https://img.shields.io/github/stars/Aider-AI/aider?style=flat) — AI pair programming in your terminal
+- [Awesome AI-Built Games](https://github.com/lappemic/awesome-ai-built-games) — ![Latest tag](https://img.shields.io/github/v/tag/lappemic/awesome-ai-built-games) ![Latest release](https://img.shields.io/github/v/release/lappemic/awesome-ai-built-games) ![GitHub stars](https://img.shields.io/github/stars/lappemic/awesome-ai-built-games?style=flat) — Curated list of playable games built with AI coding agents such as Claude Code, Cursor, Codex, Gemini, and Grok, using Three.js, Phaser, Godot, and more
 - [Cline](https://github.com/cline/cline) — ![Latest tag](https://img.shields.io/github/v/tag/cline/cline) ![Latest release](https://img.shields.io/github/v/release/cline/cline) ![GitHub stars](https://img.shields.io/github/stars/cline/cline?style=flat) — Autonomous coding agent as an SDK, IDE extension, or CLI assistant
 
 #### Education
