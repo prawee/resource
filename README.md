@@ -11,8 +11,8 @@ The chart shows the number of projects in each category. Star badges are live; G
 ```mermaid
 xychart-beta horizontal
     x-axis "Category" ["AI", "Architecture", "Backend", "Database", "DevOps", "Document", "Environment", "Frontend", "Mobile", "Quality Assurance", "Reference", "Security", "Utils"]
-    y-axis "Repositories" 0 --> 79
-    bar [79, 4, 18, 13, 13, 8, 1, 23, 8, 12, 3, 6, 29]
+    y-axis "Repositories" 0 --> 81
+    bar [81, 4, 18, 13, 13, 8, 1, 23, 8, 12, 3, 7, 29]
 ```
 
 ## Categories
@@ -21,7 +21,7 @@ xychart-beta horizontal
 
 <a id="ai"></a>
 <details open>
-<summary>AI (79)</summary>
+<summary>AI (81)</summary>
 
 #### Agent
 
@@ -103,11 +103,13 @@ xychart-beta horizontal
 - [Opencrabs](https://github.com/opencrabs/opencrabs) — ![Latest tag](https://img.shields.io/github/v/tag/opencrabs/opencrabs) ![Latest release](https://img.shields.io/github/v/release/opencrabs/opencrabs) ⭐ 1,031 — The all-in-one AI agent
 - [Har](https://github.com/os-factory/har) — ![Latest tag](https://img.shields.io/github/v/tag/os-factory/har) ![Latest release](https://img.shields.io/github/v/release/os-factory/har) ⭐ 135 — Software factory workflows 
 - [Oh My Hermes](https://github.com/rlaope/oh-my-hermes) — ![Latest tag](https://img.shields.io/github/v/tag/rlaope/oh-my-hermes) ![Latest release](https://img.shields.io/github/v/release/rlaope/oh-my-hermes) ![GitHub stars](https://img.shields.io/github/stars/rlaope/oh-my-hermes?style=flat) — Operating layer for Hermes Agent that runs parallel AI coworkers, each with its own skill and model
+- [ZCode](https://github.com/zai-org/ZCode) — ![Latest tag](https://img.shields.io/github/v/tag/zai-org/ZCode) ![Latest release](https://img.shields.io/github/v/release/zai-org/ZCode) ![GitHub stars](https://img.shields.io/github/stars/zai-org/ZCode?style=flat) — AI coding workspace with desktop, web, and terminal agent interfaces
 
 #### Personal AI Assistant
 
 - [OpenClaw](https://github.com/openclaw/openclaw) — ![Latest tag](https://img.shields.io/github/v/tag/openclaw/openclaw) ![Latest release](https://img.shields.io/github/v/release/openclaw/openclaw) ⭐ 395,017
 - [Nanobot](https://github.com/HKUDS/nanobot) — ![Latest tag](https://img.shields.io/github/v/tag/HKUDS/nanobot) ![Latest release](https://img.shields.io/github/v/release/HKUDS/nanobot) ⭐ 50,261
+- [Rakazo](https://github.com/elie222/rakazo) — ![Latest tag](https://img.shields.io/github/v/tag/elie222/rakazo) ![Latest release](https://img.shields.io/github/v/release/elie222/rakazo) ![GitHub stars](https://img.shields.io/github/stars/elie222/rakazo?style=flat) — Open-source, self-hosted persistent AI teammates with memory, routines, sandboxes, computer and browser use, and MCP integrations
 
 #### Skill
 
@@ -366,7 +368,7 @@ xychart-beta horizontal
 
 <a id="security"></a>
 <details open>
-<summary>Security (6)</summary>
+<summary>Security (7)</summary>
 
 - [Ciphey](https://github.com/bee-san/Ciphey) — ![Latest tag](https://img.shields.io/github/v/tag/bee-san/Ciphey) ![Latest release](https://img.shields.io/github/v/release/bee-san/Ciphey) ![GitHub stars](https://img.shields.io/github/stars/bee-san/Ciphey?style=flat) — Automated decryption tool using AI and natural language processing
 
@@ -382,6 +384,7 @@ xychart-beta horizontal
 #### Secret Management
 
 - [Infisical](https://github.com/Infisical/infisical) — ![Latest tag](https://img.shields.io/github/v/tag/Infisical/infisical) ![Latest release](https://img.shields.io/github/v/release/Infisical/infisical) ![GitHub stars](https://img.shields.io/github/stars/Infisical/infisical?style=flat) — Open-source platform for securing secrets, certificates, access, and AI agents
+- [OpenBao](https://github.com/openbao/openbao) — ![Latest tag](https://img.shields.io/github/v/tag/openbao/openbao) ![Latest release](https://img.shields.io/github/v/release/openbao/openbao) ![GitHub stars](https://img.shields.io/github/stars/openbao/openbao?style=flat) — Open-source solution to manage, store, and distribute sensitive data including secrets, certificates, and keys
 
 #### Static Application Security Testing (SAST)
 
