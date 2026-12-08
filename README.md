@@ -12,7 +12,7 @@ The chart shows the number of projects in each category. Star badges are live; G
 xychart-beta horizontal
     x-axis "Category" ["AI", "Architecture", "Backend", "Database", "DevOps", "Document", "Environment", "Frontend", "Mobile", "Quality Assurance", "Reference", "Security", "Utils"]
     y-axis "Repositories" 0 --> 81
-    bar [81, 4, 18, 13, 13, 8, 1, 23, 8, 12, 3, 7, 30]
+    bar [81, 4, 18, 13, 13, 8, 1, 24, 8, 12, 3, 7, 30]
 ```
 
 ## Categories
@@ -270,7 +270,7 @@ xychart-beta horizontal
 
 <a id="frontend"></a>
 <details open>
-<summary>Frontend (23)</summary>
+<summary>Frontend (24)</summary>
 
 #### Build Tool
 
@@ -299,6 +299,7 @@ xychart-beta horizontal
 - [One](https://github.com/onejs/one) — ![Latest tag](https://img.shields.io/github/v/tag/onejs/one) ![Latest release](https://img.shields.io/github/v/release/onejs/one) ⭐ 4,635
 - [AffectUI](https://github.com/flohoeller/affectui) — ![Latest tag](https://img.shields.io/github/v/tag/flohoeller/affectui) ![Latest release](https://img.shields.io/github/v/release/flohoeller/affectui) ⭐ 921
 - [Codicons](https://github.com/microsoft/vscode-codicons) — ![Latest tag](https://img.shields.io/github/v/tag/microsoft/vscode-codicons) ![Latest release](https://img.shields.io/github/v/release/microsoft/vscode-codicons) ![GitHub stars](https://img.shields.io/github/stars/microsoft/vscode-codicons?style=flat) — Visual Studio Code icon set converted into an icon font
+- [Nitro UI](https://github.com/nitrosh/nitro-ui) — ![Latest tag](https://img.shields.io/github/v/tag/nitrosh/nitro-ui) ![Latest release](https://img.shields.io/github/v/release/nitrosh/nitro-ui) ![GitHub stars](https://img.shields.io/github/stars/nitrosh/nitro-ui?style=flat) — Create HTML with Python classes instead of strings, with type safety, autocomplete support, and zero dependencies
 - [VSCode Icons](https://github.com/vscode-icons/vscode-icons) — ![Latest tag](https://img.shields.io/github/v/tag/vscode-icons/vscode-icons) ![Latest release](https://img.shields.io/github/v/release/vscode-icons/vscode-icons) ![GitHub stars](https://img.shields.io/github/stars/vscode-icons/vscode-icons?style=flat) — VS Code extension that adds file and folder icon themes
 
 </details>
