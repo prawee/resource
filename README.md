@@ -12,7 +12,7 @@ The chart shows the number of projects in each category. Star badges are live; G
 xychart-beta horizontal
     x-axis "Category" ["AI", "Architecture", "Backend", "Database", "DevOps", "Document", "Environment", "Frontend", "Mobile", "Quality Assurance", "Reference", "Security", "Utils"]
     y-axis "Repositories" 0 --> 82
-    bar [82, 4, 18, 13, 13, 8, 1, 24, 8, 12, 3, 7, 30]
+    bar [82, 4, 18, 13, 13, 8, 1, 24, 8, 12, 3, 7, 31]
 ```
 
 ## Categories
@@ -396,7 +396,7 @@ xychart-beta horizontal
 
 <a id="utils"></a>
 <details open>
-<summary>Utils (30)</summary>
+<summary>Utils (31)</summary>
 
 - [n8n](https://github.com/n8n-io/n8n) — ![Latest tag](https://img.shields.io/github/v/tag/n8n-io/n8n) ![Latest release](https://img.shields.io/github/v/release/n8n-io/n8n) ⭐ 211,727
 - [Oh My Zsh](https://github.com/ohmyzsh/ohmyzsh) — ![Latest tag](https://img.shields.io/github/v/tag/ohmyzsh/ohmyzsh) ![Latest release](https://img.shields.io/github/v/release/ohmyzsh/ohmyzsh) ⭐ 190,787
@@ -438,6 +438,7 @@ xychart-beta horizontal
 
 #### Project Management
 
+- [Itsaplan](https://github.com/croffasia/itsaplan) — ![Latest tag](https://img.shields.io/github/v/tag/croffasia/itsaplan) ![Latest release](https://img.shields.io/github/v/release/croffasia/itsaplan) ![GitHub stars](https://img.shields.io/github/stars/croffasia/itsaplan?style=flat) — Open-source, self-hosted alternative to Linear and Plane for project management and issue tracking, where teams and AI agents plan and ship products together
 - [Timeful](https://github.com/schej-it/timeful) — ![Latest tag](https://img.shields.io/github/v/tag/schej-it/timeful) ![Latest release](https://img.shields.io/github/v/release/schej-it/timeful) ![GitHub stars](https://img.shields.io/github/stars/schej-it/timeful?style=flat) — Self-hosted scheduling platform for finding the best meeting time across groups and calendars
 - [Tuff](https://github.com/usetuff/tuff) — ![Latest tag](https://img.shields.io/github/v/tag/usetuff/tuff) ![Latest release](https://img.shields.io/github/v/release/usetuff/tuff) ![GitHub stars](https://img.shields.io/github/stars/usetuff/tuff?style=flat) — Self-hosted alternative to Linear and ClickUp with tasks, docs and chat for teams and AI agents
 
