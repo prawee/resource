@@ -13,4 +13,4 @@
 
 ## 3. Archive
 
-- [ ] 3.1 Archive this change and sync the `release-process` spec.
+- [x] 3.1 Archive this change and sync the `release-process` spec.
