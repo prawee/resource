@@ -11,8 +11,8 @@ The chart shows the number of projects in each category. Star badges are live; G
 ```mermaid
 xychart-beta horizontal
     x-axis "Category" ["AI", "Architecture", "Backend", "Database", "DevOps", "Document", "Environment", "Frontend", "Mobile", "Quality Assurance", "Reference", "Security", "Utils"]
-    y-axis "Repositories" 0 --> 82
-    bar [82, 4, 18, 13, 13, 8, 1, 24, 8, 12, 3, 7, 31]
+    y-axis "Repositories" 0 --> 84
+    bar [84, 4, 18, 13, 19, 8, 1, 24, 8, 12, 3, 7, 31]
 ```
 
 ## Categories
@@ -21,7 +21,7 @@ xychart-beta horizontal
 
 <a id="ai"></a>
 <details open>
-<summary>AI (82)</summary>
+<summary>AI (84)</summary>
 
 #### Agent
 
@@ -58,6 +58,7 @@ xychart-beta horizontal
 - [Aider](https://github.com/Aider-AI/aider) — ![Latest tag](https://img.shields.io/github/v/tag/Aider-AI/aider) ![Latest release](https://img.shields.io/github/v/release/Aider-AI/aider) ![GitHub stars](https://img.shields.io/github/stars/Aider-AI/aider?style=flat) — AI pair programming in your terminal
 - [Awesome AI-Built Games](https://github.com/lappemic/awesome-ai-built-games) — ![Latest tag](https://img.shields.io/github/v/tag/lappemic/awesome-ai-built-games) ![Latest release](https://img.shields.io/github/v/release/lappemic/awesome-ai-built-games) ![GitHub stars](https://img.shields.io/github/stars/lappemic/awesome-ai-built-games?style=flat) — Curated list of playable games built with AI coding agents such as Claude Code, Cursor, Codex, Gemini, and Grok, using Three.js, Phaser, Godot, and more
 - [Cline](https://github.com/cline/cline) — ![Latest tag](https://img.shields.io/github/v/tag/cline/cline) ![Latest release](https://img.shields.io/github/v/release/cline/cline) ![GitHub stars](https://img.shields.io/github/stars/cline/cline?style=flat) — Autonomous coding agent as an SDK, IDE extension, or CLI assistant
+- [Floorplan](https://github.com/haydenschmitty/floorplan) — ![Latest tag](https://img.shields.io/github/v/tag/haydenschmitty/floorplan) ![Latest release](https://img.shields.io/github/v/release/haydenschmitty/floorplan) ![GitHub stars](https://img.shields.io/github/stars/haydenschmitty/floorplan?style=flat) — Interactive, plain-English maps of your codebase drawn by Claude or Codex to show how your app fits together
 
 #### Education
 
@@ -122,6 +123,7 @@ xychart-beta horizontal
 - [Agent Skills](https://github.com/Emmraan/agent-skills) — ![Latest tag](https://img.shields.io/github/v/tag/Emmraan/agent-skills) ![Latest release](https://img.shields.io/github/v/release/Emmraan/agent-skills) ⭐ 1 — Collection of 180+ portable SKILL.md capability modules for AI agents
 - [Diagram Design](https://github.com/cathrynlavery/diagram-design) — ![Latest tag](https://img.shields.io/github/v/tag/cathrynlavery/diagram-design) ![Latest release](https://img.shields.io/github/v/release/cathrynlavery/diagram-design) ![GitHub stars](https://img.shields.io/github/stars/cathrynlavery/diagram-design?style=flat) — Agent skill for editorial diagram design across 52 diagram types, outputting self-contained HTML and SVG
 - [Requirements Elicitation Skill](https://github.com/EchoAran/requirements-elicitation-skill) — ![Latest tag](https://img.shields.io/github/v/tag/EchoAran/requirements-elicitation-skill) ![Latest release](https://img.shields.io/github/v/release/EchoAran/requirements-elicitation-skill) ⭐ 0 — Stateful, adaptive requirements interviews that turn vague ideas into traceable requirement artifacts
+- [TypeSafe Skills](https://github.com/typesafe-ai/skills) — ![Latest tag](https://img.shields.io/github/v/tag/typesafe-ai/skills) ![Latest release](https://img.shields.io/github/v/release/typesafe-ai/skills) ![GitHub stars](https://img.shields.io/github/stars/typesafe-ai/skills?style=flat) — Agent skills for building with TypeSafe's System One API
 
 #### UI
 
@@ -214,7 +216,7 @@ xychart-beta horizontal
 
 <a id="devops"></a>
 <details open>
-<summary>DevOps (13)</summary>
+<summary>DevOps (19)</summary>
 
 - [Caddy](https://github.com/caddyserver/caddy) — ![Latest tag](https://img.shields.io/github/v/tag/caddyserver/caddy) ![Latest release](https://img.shields.io/github/v/release/caddyserver/caddy) ⭐ 79,383
 - [PM2](https://github.com/Unitech/pm2) — ![Latest tag](https://img.shields.io/github/v/tag/Unitech/pm2) ![Latest release](https://img.shields.io/github/v/release/Unitech/pm2) ⭐ 43,340
@@ -225,6 +227,12 @@ xychart-beta horizontal
 - [DDev](https://github.com/ddev/ddev) — ![Latest tag](https://img.shields.io/github/v/tag/ddev/ddev) ![Latest release](https://img.shields.io/github/v/release/ddev/ddev) ⭐ 3,962
 - [Piko](https://github.com/andydunstall/piko) — ![Latest tag](https://img.shields.io/github/v/tag/andydunstall/piko) ![Latest release](https://img.shields.io/github/v/release/andydunstall/piko) ⭐ 2,203
 - [Kool](https://github.com/kool-dev/kool) — ![Latest tag](https://img.shields.io/github/v/tag/kool-dev/kool) ![Latest release](https://img.shields.io/github/v/release/kool-dev/kool) ⭐ 726
+- [Dockerman](https://github.com/ZingerLittleBee/dockerman.app) — ![Latest tag](https://img.shields.io/github/v/tag/ZingerLittleBee/dockerman.app) ![Latest release](https://img.shields.io/github/v/release/ZingerLittleBee/dockerman.app) ![GitHub stars](https://img.shields.io/github/stars/ZingerLittleBee/dockerman.app?style=flat) — A modern, lightweight Docker management UI built with Tauri and React, focused on simplicity and performance
+- [DockGe](https://github.com/louislam/dockge) — ![Latest tag](https://img.shields.io/github/v/tag/louislam/dockge) ![Latest release](https://img.shields.io/github/v/release/louislam/dockge) ![GitHub stars](https://img.shields.io/github/stars/louislam/dockge?style=flat) — Fancy, easy-to-use and reactive self-hosted Docker Compose stack-oriented manager
+- [Galette](https://github.com/galette/docker) — ![Latest tag](https://img.shields.io/github/v/tag/galette/docker) ![Latest release](https://img.shields.io/github/v/release/galette/docker) ![GitHub stars](https://img.shields.io/github/stars/galette/docker?style=flat) — Membership management web application for non-profit organizations, packaged in a Docker container
+- [LogDeck](https://github.com/AmoabaKelvin/logdeck) — ![Latest tag](https://img.shields.io/github/v/tag/AmoabaKelvin/logdeck) ![Latest release](https://img.shields.io/github/v/release/AmoabaKelvin/logdeck) ![GitHub stars](https://img.shields.io/github/stars/AmoabaKelvin/logdeck?style=flat) — Self-hosted log viewing and container management for Docker and Podman, with MCP support
+- [Rancher](https://github.com/rancher/rancher) — ![Latest tag](https://img.shields.io/github/v/tag/rancher/rancher) ![Latest release](https://img.shields.io/github/v/release/rancher/rancher) ![GitHub stars](https://img.shields.io/github/stars/rancher/rancher?style=flat) — Complete container management platform
+- [Yacht](https://github.com/Yacht-sh/Yacht) — ![Latest tag](https://img.shields.io/github/v/tag/Yacht-sh/Yacht) ![Latest release](https://img.shields.io/github/v/release/Yacht-sh/Yacht) ![GitHub stars](https://img.shields.io/github/stars/Yacht-sh/Yacht?style=flat) — A web interface for managing Docker containers with an emphasis on templating to provide 1-click deployments
 
 #### Developer Portal
 
