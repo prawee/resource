@@ -45,7 +45,7 @@ Commits SHALL be pushed to the feature branch, not directly to `develop`, except
 
 #### Scenario: Tool addition pushed to develop
 - **WHEN** a tool record has been validated
-- **THEN** the agent commits only that record, pushes it to `develop`, and refreshes `README.md` with `scripts/update-readme.sh` without opening a PR
+- **THEN** the agent commits only that record, pushes it to `develop`, and lets the `update-readme.yml` workflow refresh `README.md` without opening a PR
 
 ### Requirement: Update script accepts branch parameter
 The `scripts/update-readme.sh` script SHALL accept the current branch name dynamically instead of hardcoding `develop`.
@@ -53,3 +53,10 @@ The `scripts/update-readme.sh` script SHALL accept the current branch name dynam
 #### Scenario: Running on feature branch
 - **WHEN** the script is run on a feature branch
 - **THEN** it commits and pushes to the current branch without error
+
+### Requirement: PRs assigned to the user
+Every pull request the agent opens SHALL be assigned to the authenticated user.
+
+#### Scenario: Opening a PR
+- **WHEN** the agent runs `gh pr create` for any base branch
+- **THEN** the command includes `--assignee @me`

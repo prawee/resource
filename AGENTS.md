@@ -14,11 +14,15 @@ Every change to this project SHALL go through the OpenSpec lifecycle. No code or
 
 Never work directly on `develop` or `master` (except tool additions, which go directly to `develop`). Never push to `master`. Never force-push.
 
+## Pull requests
+
+Every PR you open SHALL be assigned to the user: always pass `--assignee @me` to `gh pr create`. This applies to feature PRs to `develop`, release PRs to `master`, and back-merge PRs. Releases follow `openspec/specs/release-process/spec.md`.
+
 ## Adding a GitHub repository
 
 When the user asks to add a GitHub repository (for example, `add https://github.com/owner/repo`, a bare repository URL in the catalog-addition context, or an equivalent request in Thai), load and follow the `add-tool-to-catalog` skill **before making changes**.
 
-- Tool additions do not use OpenSpec, a feature branch, or a PR. Work on an up-to-date `develop`, commit only the new record, push it to `develop`, then run `scripts/update-readme.sh`.
+- Tool additions do not use OpenSpec, a feature branch, or a PR. Work on an up-to-date `develop`, commit only the new record, push it to `develop`. The `update-readme.yml` workflow then refreshes `README.md`: wait for its run, `git pull --ff-only`, and confirm the entry. Do not run `scripts/update-readme.sh` on `develop` unless that workflow run fails.
 - Check for an existing repository case-insensitively. If it is already listed, report its file and category; do not create a duplicate.
 - Do not manually edit generated catalog entries in `README.md`.
 - Stage only files belonging to the requested task. Leave unrelated modifications and untracked files untouched.
