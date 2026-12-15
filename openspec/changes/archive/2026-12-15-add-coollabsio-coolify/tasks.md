@@ -7,5 +7,5 @@
 
 ## 2. Commit and refresh
 
-- [ ] 2.1 Commit the record and push to `feat/add-coollabsio-coolify`.
-- [ ] 2.2 Run `bash scripts/update-readme.sh` to refresh `README.md`.
+- [x] 2.1 Commit the record and push to `feat/add-coollabsio-coolify`.
+- [x] 2.2 Run `bash scripts/update-readme.sh` to refresh `README.md`.

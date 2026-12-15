@@ -1,3 +1,7 @@
+## Purpose
+
+Defines which tools the catalog lists and where each is placed, so every entry is a single validated record.
+
 ## ADDED Requirements
 
 ### Requirement: Coolify catalog entry
