@@ -1,0 +1,10 @@
+## ADDED Requirements
+
+### Requirement: Coolify catalog entry
+
+The catalog SHALL include `coollabsio/coolify` as a single record in category `DevOps`.
+
+#### Scenario: Record exists and validates
+
+- **WHEN** `python3 scripts/build_readme.py --validate` runs
+- **THEN** `tools/coollabsio-coolify.md` passes validation with `repository: "coollabsio/coolify"` and no duplicate repository
