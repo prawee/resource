@@ -266,11 +266,11 @@ def make_readme(tools, stars):
         lines.extend(["</details>", ""])
 
     lines.extend([
-        "## Add a tool with Copilot",
+        "## Add a tool with an AI agent",
         "",
-        "Use the `add-tool-to-catalog` skill in Copilot Chat. Paste a GitHub repository URL and ask, for example: `Use the add-tool-to-catalog skill to add https://github.com/owner/repo.` It checks for duplicates, selects a category and subcategory, creates the tool record, and validates it.",
+        "Paste a GitHub repository URL into your AI coding agent and ask it to use the `add-tool-to-catalog` skill, for example: `Use the add-tool-to-catalog skill to add https://github.com/owner/repo.` It checks for duplicates, selects a category and subcategory, creates and validates the tool record, and pushes it to `develop`. GitHub Actions then refreshes this README.",
         "",
-        "See the [skill instructions](.github/skills/add-tool-to-catalog/SKILL.md).",
+        "See the [skill instructions](.agents/skills/add-tool-to-catalog/SKILL.md) and the project workflow in [`AGENTS.md`](AGENTS.md).",
         "",
         "## Add a tool",
         "",
