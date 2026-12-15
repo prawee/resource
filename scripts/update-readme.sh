@@ -6,10 +6,12 @@
 # or an active `gh auth login` session).
 #
 # Usage:
-#   ./scripts/update-readme.sh              # refresh, commit, push
+#   ./scripts/update-readme.sh              # refresh, commit, push to current branch
 #   ./scripts/update-readme.sh --offline    # reuse existing star counts, no API calls
 #   ./scripts/update-readme.sh --validate   # only validate tool records
 #   ./scripts/update-readme.sh --dry-run    # refresh README but skip commit/push
+#
+# Works on any branch except master/main. Pushes to the current branch.
 
 set -euo pipefail
 
@@ -17,9 +19,12 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
 
 BRANCH="$(git branch --show-current)"
-if [[ "$BRANCH" != "develop" ]]; then
-    echo "Error: expected branch 'develop', got '$BRANCH'." >&2
-    echo "Switch to develop first: git checkout develop" >&2
+if [[ -z "$BRANCH" ]]; then
+    echo "Error: could not determine current branch." >&2
+    exit 1
+fi
+if [[ "$BRANCH" == "master" || "$BRANCH" == "main" ]]; then
+    echo "Error: refusing to run on '$BRANCH'. Use a feature branch." >&2
     exit 1
 fi
 

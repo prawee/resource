@@ -1,17 +1,26 @@
 # Resource catalog: editor instructions
 
+## OpenSpec-first workflow
+
+Every change to this project SHALL go through the OpenSpec lifecycle. No code or file changes without an OpenSpec change.
+
+1. **Create a branch** from `develop` before any edits. Branch name pattern: `<type>/<short-description>` where type is `feat`, `fix`, `chore`, `docs`, or `refactor`.
+2. **Create an OpenSpec change** using `openspec new change "<name>"`. Write the proposal, specs, design, and tasks.
+3. **Implement** the tasks on the feature branch. Commit and push to the feature branch.
+4. **Archive** the change using the `openspec-archive-change` skill. Sync specs if needed.
+5. **Report** the branch name and suggest creating a PR to `develop`.
+
+Never work directly on `develop` or `master`. Never force-push.
+
 ## Adding a GitHub repository
 
 When the user asks to add a GitHub repository (for example, `add https://github.com/owner/repo`, a bare repository URL in the catalog-addition context, or an equivalent request in Thai), load and follow the `add-tool-to-catalog` skill **before making changes**.
 
-- In Mittr Code, use `load_skill` with the name `add-tool-to-catalog`. Do not substitute a hand-written workflow for the approved skill.
-- If the skill is unavailable or loading is declined, explain the limitation and ask how to proceed rather than silently bypassing it.
-- Check for an existing repository case-insensitively. If it is already listed, report its file and category; do not create a duplicate or commit unrelated changes.
-- For a new entry, complete the skill's workflow, including validation, a scoped commit, and a push to `develop`. Do not stop after creating the record unless an operation is declined or blocked.
-- Do not manually edit generated catalog entries in `README.md`. Follow the skill's rules about regeneration; do not regenerate it by default.
+- The skill follows the OpenSpec workflow: create branch, create openspec change, implement, archive.
+- Check for an existing repository case-insensitively. If it is already listed, report its file and category; do not create a duplicate.
+- Do not manually edit generated catalog entries in `README.md`.
 - Stage only files belonging to the requested task. Leave unrelated modifications and untracked files untouched.
-- Confirm the branch before committing. If it is not `develop`, ask the user rather than switching branches or pushing elsewhere. Never force-push.
-- Report the entry's category, validation result, commit hash, and pushed branch, or explain exactly what remains blocked.
+- Report the entry's category, validation result, commit hash, and branch, or explain exactly what remains blocked.
 
 ## Editor approval and safety
 
