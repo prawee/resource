@@ -48,21 +48,20 @@ Tool additions do **not** use OpenSpec, a feature branch, or a PR. They are comm
    - Never push to `master` or `main`, never force push.
    - Skip this step if the repository was already listed (no file was created).
 
-9. Refresh README.md using the local update script:
+9. Let CI refresh README.md. The push to `develop` triggers `.github/workflows/update-readme.yml`, which regenerates `README.md` with live star counts and pushes `chore: refresh repository stars`. Do **not** run `scripts/update-readme.sh` here: it races the workflow and its push is rejected.
 
-    ```bash
-    bash scripts/update-readme.sh
-    ```
+    - Wait for the run on the pushed commit to complete:
 
-    This script fetches live star counts via the GitHub API, regenerates `README.md`, commits it, and pushes to the current branch. It requires a GitHub token (`GITHUB_TOKEN`, `GH_TOKEN`, or an active `gh auth login` session). If no token is available, fall back to offline mode:
+      ```bash
+      gh run list --workflow update-readme.yml --branch develop --limit 1 --json status,conclusion,headSha
+      ```
 
-    ```bash
-    bash scripts/update-readme.sh --offline
-    ```
+    - Then `git pull --ff-only` and confirm the new repository appears in `README.md`.
+    - Fallback only if the run failed or never started: `bash scripts/update-readme.sh` (or `--offline` if no GitHub token is available).
 
     Do not regenerate or commit `README.md` manually.
 
-10. **Report** the created file, category/subcategory and brief rationale, validation result, and commit hashes pushed to `develop`. If the repository was already listed, report that instead of modifying files.
+10. **Report** the created file, category/subcategory and brief rationale, validation result, and commit hashes on `develop` (the record commit and the CI README commit). If the repository was already listed, report that instead of modifying files.
 
 ## Completion
 
