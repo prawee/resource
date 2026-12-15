@@ -7,7 +7,7 @@ All changes in this project must go through the OpenSpec proposal → implement 
 ## Requirements
 
 ### Requirement: OpenSpec required for every change
-Every change to the project SHALL go through the OpenSpec lifecycle: create a proposal, implement the tasks, then archive the change.
+Every change to the project SHALL go through the OpenSpec lifecycle: create a proposal, implement the tasks, then archive the change. Adding a tool record to the catalog is exempt from this lifecycle.
 
 #### Scenario: New feature or fix requested
 - **WHEN** a user requests a change to the project
@@ -15,10 +15,10 @@ Every change to the project SHALL go through the OpenSpec lifecycle: create a pr
 
 #### Scenario: Simple tool addition
 - **WHEN** a user asks to add a GitHub repository to the catalog
-- **THEN** the agent creates an OpenSpec change, implements the tool record, and archives the change
+- **THEN** the agent adds the tool record without creating an OpenSpec change
 
 ### Requirement: Branch per change
-Every change SHALL start on a new branch created from `develop`.
+Every change SHALL start on a new branch created from `develop`, except tool additions, which are made directly on `develop`.
 
 #### Scenario: Starting a new change
 - **WHEN** an OpenSpec change is created
@@ -28,8 +28,12 @@ Every change SHALL start on a new branch created from `develop`.
 - **WHEN** a new branch is created
 - **THEN** the branch name follows the pattern `<type>/<short-description>` where type is one of `feat`, `fix`, `chore`, `docs`, `refactor`
 
+#### Scenario: Tool addition on develop
+- **WHEN** a user asks to add a GitHub repository to the catalog
+- **THEN** the agent updates `develop` from the remote and makes the change on `develop` without creating a branch
+
 ### Requirement: Push to feature branch
-Commits SHALL be pushed to the feature branch, not directly to `develop`.
+Commits SHALL be pushed to the feature branch, not directly to `develop`, except tool additions, which are pushed directly to `develop`.
 
 #### Scenario: Completing implementation
 - **WHEN** implementation tasks are complete
@@ -38,6 +42,10 @@ Commits SHALL be pushed to the feature branch, not directly to `develop`.
 #### Scenario: Archive and merge
 - **WHEN** the change is archived
 - **THEN** the agent reports the branch name and suggests creating a PR to `develop`
+
+#### Scenario: Tool addition pushed to develop
+- **WHEN** a tool record has been validated
+- **THEN** the agent commits only that record, pushes it to `develop`, and refreshes `README.md` with `scripts/update-readme.sh` without opening a PR
 
 ### Requirement: Update script accepts branch parameter
 The `scripts/update-readme.sh` script SHALL accept the current branch name dynamically instead of hardcoding `develop`.
