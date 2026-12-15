@@ -4,23 +4,25 @@
 
 Every change to this project SHALL go through the OpenSpec lifecycle. No code or file changes without an OpenSpec change.
 
+**Exception:** adding a tool to the catalog does not use OpenSpec or a feature branch. See "Adding a GitHub repository" below.
+
 1. **Create a branch** from `develop` before any edits. Branch name pattern: `<type>/<short-description>` where type is `feat`, `fix`, `chore`, `docs`, or `refactor`.
 2. **Create an OpenSpec change** using `openspec new change "<name>"`. Write the proposal, specs, design, and tasks.
 3. **Implement** the tasks on the feature branch. Commit and push to the feature branch.
 4. **Archive** the change using the `openspec-archive-change` skill. Sync specs if needed.
 5. **Report** the branch name and suggest creating a PR to `develop`.
 
-Never work directly on `develop` or `master`. Never force-push.
+Never work directly on `develop` or `master` (except tool additions, which go directly to `develop`). Never push to `master`. Never force-push.
 
 ## Adding a GitHub repository
 
 When the user asks to add a GitHub repository (for example, `add https://github.com/owner/repo`, a bare repository URL in the catalog-addition context, or an equivalent request in Thai), load and follow the `add-tool-to-catalog` skill **before making changes**.
 
-- The skill follows the OpenSpec workflow: create branch, create openspec change, implement, archive.
+- Tool additions do not use OpenSpec, a feature branch, or a PR. Work on an up-to-date `develop`, commit only the new record, push it to `develop`, then run `scripts/update-readme.sh`.
 - Check for an existing repository case-insensitively. If it is already listed, report its file and category; do not create a duplicate.
 - Do not manually edit generated catalog entries in `README.md`.
 - Stage only files belonging to the requested task. Leave unrelated modifications and untracked files untouched.
-- Report the entry's category, validation result, commit hash, and branch, or explain exactly what remains blocked.
+- Report the entry's category, validation result, and commit hash, or explain exactly what remains blocked.
 
 ## Editor approval and safety
 
