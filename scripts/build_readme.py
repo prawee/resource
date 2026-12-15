@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import html
 import json
 import os
 import re
@@ -201,15 +202,20 @@ def md_escape(value):
     return MARKDOWN_SPECIAL_RE.sub(r"\\\1", value)
 
 
+def category_anchors(category_names):
+    anchors = {name: slugify(name) for name in category_names}
+    if len(set(anchors.values())) != len(anchors):
+        raise ValueError("Category names produce duplicate anchors; rename a category")
+    return anchors
+
+
 def make_readme(tools, stars):
     categories = defaultdict(list)
     for tool in tools:
         tool["stars"] = stars.get(tool["repository"].lower())
         categories[tool["category"]].append(tool)
     category_names = sorted(categories, key=str.casefold)
-    anchors = {name: slugify(name) for name in category_names}
-    if len(set(anchors.values())) != len(anchors):
-        raise ValueError("Category names produce duplicate anchors; rename a category")
+    anchors = category_anchors(category_names)
 
     lines = [
         "# Resource",
@@ -239,7 +245,7 @@ def make_readme(tools, stars):
         lines.extend([
             f'<a id="{anchors[category]}"></a>',
             "<details open>",
-            f"<summary>{md_escape(category)} ({len(categories[category])})</summary>",
+            f"<summary>{html.escape(category)} ({len(categories[category])})</summary>",
             "",
         ])
         grouped = defaultdict(list)
@@ -266,11 +272,11 @@ def make_readme(tools, stars):
         lines.extend(["</details>", ""])
 
     lines.extend([
-        "## Add a tool with Copilot",
+        "## Add a tool with an AI agent",
         "",
-        "Use the `add-tool-to-catalog` skill in Copilot Chat. Paste a GitHub repository URL and ask, for example: `Use the add-tool-to-catalog skill to add https://github.com/owner/repo.` It checks for duplicates, selects a category and subcategory, creates the tool record, and validates it.",
+        "Paste a GitHub repository URL into your AI coding agent and ask it to use the `add-tool-to-catalog` skill, for example: `Use the add-tool-to-catalog skill to add https://github.com/owner/repo.` It checks for duplicates, selects a category and subcategory, creates and validates the tool record, and pushes it to `develop`. GitHub Actions then refreshes this README.",
         "",
-        "See the [skill instructions](.github/skills/add-tool-to-catalog/SKILL.md).",
+        "See the [skill instructions](.agents/skills/add-tool-to-catalog/SKILL.md) and the project workflow in [`AGENTS.md`](AGENTS.md).",
         "",
         "## Add a tool",
         "",
@@ -303,6 +309,10 @@ def main():
     if not tools:
         raise SystemExit("No Markdown tool records found in tools/.")
     if args.validate:
+        try:
+            category_anchors(sorted({t["category"] for t in tools}, key=str.casefold))
+        except ValueError as error:
+            raise SystemExit(f"{error}.")
         print(f"Validated {len(tools)} tool records in {len(set(t['category'] for t in tools))} categories.")
         return
     stars = fetch_stars(tools, offline=args.offline)
