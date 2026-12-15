@@ -4,7 +4,7 @@
 
 - [x] 1.1 Create `chore/release-v2.2.1` from `develop` and merge `origin/master` (already up to date).
 - [x] 1.2 Run `python3 scripts/build_readme.py --validate` and `openspec validate --all` and confirm they pass.
-- [ ] 1.3 Push and open a PR to `master` with assignee `@me`.
+- [x] 1.3 Push and open PR #22 to `master` with assignee `@me`.
 
 ## 2. Publish
 
@@ -13,4 +13,4 @@
 
 ## 3. Archive
 
-- [ ] 3.1 Archive this change and sync the `release-process` spec.
+- [x] 3.1 Archive this change and sync the `release-process` spec.
