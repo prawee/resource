@@ -12,5 +12,5 @@
 
 ## 3. Archive and PR
 
-- [ ] 3.1 Archive this change and sync specs.
+- [x] 3.1 Archive this change and sync specs.
 - [ ] 3.2 Open a PR to `develop` with `--assignee @me`.
