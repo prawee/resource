@@ -33,7 +33,7 @@ Tool additions do **not** use OpenSpec, a feature branch, or a PR. They are comm
    ---
    ```
 
-   `name`, `category`, and `repository` are required by `scripts/build_readme.py`. `subcategory` and `description` are optional; add them when useful. Keep descriptions concise and grounded in the repository's stated purpose.
+   `name`, `category`, and `repository` are required by `scripts/build_readme.py`. `subcategory`, `description`, and `license` are optional; add them when useful. Keep descriptions concise and grounded in the repository's stated purpose. For `license`, use the SPDX identifier of the repository license (for example `MIT`, `Apache-2.0`); omit it when unknown.
 
 7. Validate all records from the repository root. This checks required fields, the `owner/name` format, and duplicate repositories:
 
@@ -60,6 +60,8 @@ Tool additions do **not** use OpenSpec, a feature branch, or a PR. They are comm
     - Fallback only if the run failed or never started: `bash scripts/update-readme.sh` (or `--offline` if no GitHub token is available).
 
     Do not regenerate or commit `README.md` manually.
+
+    Records added without a `license` can be filled later with `python3 scripts/build_readme.py --licenses` (requires `GITHUB_TOKEN`), which writes the SPDX identifier reported by GitHub into each record that lacks one.
 
 10. **Report** the created file, category/subcategory and brief rationale, validation result, and commit hashes on `develop` (the record commit and the CI README commit). If the repository was already listed, report that instead of modifying files.
 
