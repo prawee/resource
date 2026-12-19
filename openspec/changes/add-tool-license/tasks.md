@@ -18,7 +18,7 @@
 
 ## 4. Integration check
 
-- [ ] 4.1 Run `--licenses` with a token on the real catalog, review the unresolved list, run `--validate`, and confirm `git diff --stat` shows only added `license` lines in `tools/*.md`.
+- [x] 4.1 Run `--licenses` with a token on the real catalog, review the unresolved list, run `--validate`, and confirm `git diff --stat` shows only added `license` lines in `tools/*.md`.
 
 ## Workflow follow-up
 
