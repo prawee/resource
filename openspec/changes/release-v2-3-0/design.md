@@ -27,5 +27,12 @@ Re-measure with `git rev-list --left-right --count origin/master...origin/develo
 1. `chore/release-v2-3-0` from `develop`; `git merge origin/master`, resolve `README.md` by taking the `develop` side.
 2. `python3 scripts/build_readme.py --validate` and `openspec validate --all --strict`.
 3. PR to `master` with assignee `@me`.
-4. After merge: `gh release create v2.3.0 --target master --latest` with notes in the `v2.2.1` format, listing the 7 new tools and the license capability, plus Full Changelog `v2.2.1...v2.3.0`.
-5. Back-merge `master` into `develop` via a PR with assignee `@me`.
+4. After the PR is merged, tag the merge commit of that PR: `gh release create v2.3.0 --target master --latest`. The tag lands on the merge commit on `master`, as `v2.2.1` landed on `31fcad2`.
+5. Confirm the workflow ran on `master` after the merge: `gh run list --workflow update-readme.yml --branch master --limit 1`, and that the release is the latest one: `gh api repos/prawee/resource/releases/latest --jq .tag_name`.
+6. Back-merge `master` into `develop` via a PR with assignee `@me`, then confirm `git rev-list --left-right --count origin/master...origin/develop` shows no divergence in code files.
+
+## Rollback
+
+- Before tagging: close the PR and delete the release branch; `master` is untouched.
+- After tagging but before back-merge: delete the tag and the GitHub Release (`gh release delete v2.3.0 --cleanup-tag`), then revert the merge commit on `master`.
+- After back-merge: revert the release merge on `master` and the back-merge on `develop`; `README.md` regenerates from the records, so no manual README edit is needed.

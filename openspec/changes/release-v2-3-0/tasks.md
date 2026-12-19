@@ -8,8 +8,10 @@
 
 ## 2. Publish
 
-- [ ] 2.1 After the PR is merged, create GitHub Release `v2.3.0` on `master` with notes in the `v2.2.1` format.
-- [ ] 2.2 Open a PR from `master` to `develop` with assignee `@me`.
+- [ ] 2.1 After the PR is merged, create GitHub Release `v2.3.0` on `master` with notes in the `v2.2.1` format: the 7 new tools listed by category, one line describing the `tool-license` capability, and the Full Changelog link `v2.2.1...v2.3.0`.
+- [ ] 2.2 Confirm `update-readme.yml` passed on `master` and that `gh api repos/prawee/resource/releases/latest` reports `v2.3.0`.
+- [ ] 2.3 Open a PR from `master` to `develop` with assignee `@me`.
+- [ ] 2.4 After that PR is merged, confirm `develop` and `master` hold the same files and the working tree is clean.
 
 ## 3. Archive
 
