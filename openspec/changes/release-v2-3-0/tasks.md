@@ -3,7 +3,7 @@
 ## 1. Prepare release branch
 
 - [ ] 1.1 Create `chore/release-v2-3-0` from `develop` and merge `origin/master`.
-- [ ] 1.2 If `README.md` conflicts, keep the `develop` version, then run `python3 scripts/build_readme.py --validate` and `openspec validate --all --strict`.
+- [ ] 1.2 Resolve the expected `README.md` conflict by keeping the `develop` version (`git checkout --ours README.md && git add README.md`), then run `python3 scripts/build_readme.py --validate` and `openspec validate --all --strict`.
 - [ ] 1.3 Push and open a PR to `master` with assignee `@me`.
 
 ## 2. Publish
