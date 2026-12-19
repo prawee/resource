@@ -39,16 +39,16 @@ xychart-beta horizontal
 
 #### Coding
 
-- [Orca](https://github.com/stablyai/orca) — ![Latest tag](https://img.shields.io/github/v/tag/stablyai/orca) ![Latest release](https://img.shields.io/github/v/release/stablyai/orca) ⭐ 194,833 — License: MIT
-- [Spec Kit](https://github.com/github/spec-kit) — ![Latest tag](https://img.shields.io/github/v/tag/github/spec-kit) ![Latest release](https://img.shields.io/github/v/release/github/spec-kit) ⭐ 156,215 — Toolkit to help you get started with SDD — License: MIT
-- [t3code](https://github.com/pingdotgg/t3code) — ![Latest tag](https://img.shields.io/github/v/tag/pingdotgg/t3code) ![Latest release](https://img.shields.io/github/v/release/pingdotgg/t3code) ⭐ 105,042 — License: MIT
+- [Orca](https://github.com/stablyai/orca) — ![Latest tag](https://img.shields.io/github/v/tag/stablyai/orca) ![Latest release](https://img.shields.io/github/v/release/stablyai/orca) ⭐ 194,840 — License: MIT
+- [Spec Kit](https://github.com/github/spec-kit) — ![Latest tag](https://img.shields.io/github/v/tag/github/spec-kit) ![Latest release](https://img.shields.io/github/v/release/github/spec-kit) ⭐ 156,216 — Toolkit to help you get started with SDD — License: MIT
+- [t3code](https://github.com/pingdotgg/t3code) — ![Latest tag](https://img.shields.io/github/v/tag/pingdotgg/t3code) ![Latest release](https://img.shields.io/github/v/release/pingdotgg/t3code) ⭐ 105,048 — License: MIT
 - [OpenSpec](https://github.com/Fission-AI/OpenSpec) — ![Latest tag](https://img.shields.io/github/v/tag/Fission-AI/OpenSpec) ![Latest release](https://img.shields.io/github/v/release/Fission-AI/OpenSpec) ⭐ 77,395 — Spec-driven development (SDD) — License: MIT
 - [Cline](https://github.com/cline/cline) — ![Latest tag](https://img.shields.io/github/v/tag/cline/cline) ![Latest release](https://img.shields.io/github/v/release/cline/cline) ⭐ 72,229 — Autonomous coding agent as an SDK, IDE extension, or CLI assistant — License: Apache-2.0
 - [BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) — ![Latest tag](https://img.shields.io/github/v/tag/bmad-code-org/BMAD-METHOD) ![Latest release](https://img.shields.io/github/v/release/bmad-code-org/BMAD-METHOD) ⭐ 56,999 — Breakthrough Method for Agile AI-Driven Development
 - [Aider](https://github.com/Aider-AI/aider) — ![Latest tag](https://img.shields.io/github/v/tag/Aider-AI/aider) ![Latest release](https://img.shields.io/github/v/release/Aider-AI/aider) ⭐ 50,522 — AI pair programming in your terminal — License: Apache-2.0
 - [Paseo](https://github.com/getpaseo/paseo) — ![Latest tag](https://img.shields.io/github/v/tag/getpaseo/paseo) ![Latest release](https://img.shields.io/github/v/release/getpaseo/paseo) ⭐ 28,410 — Orchestrate multiple coding agents
 - [Paradev](https://github.com/ParadevAI/Paradev) — ![Latest tag](https://img.shields.io/github/v/tag/ParadevAI/Paradev) ![Latest release](https://img.shields.io/github/v/release/ParadevAI/Paradev) ⭐ 17,545 — License: MIT
-- [freebuff](https://github.com/CodebuffAI/freebuff) — ![Latest tag](https://img.shields.io/github/v/tag/CodebuffAI/freebuff) ![Latest release](https://img.shields.io/github/v/release/CodebuffAI/freebuff) ⭐ 14,882 — License: Apache-2.0
+- [freebuff](https://github.com/CodebuffAI/freebuff) — ![Latest tag](https://img.shields.io/github/v/tag/CodebuffAI/freebuff) ![Latest release](https://img.shields.io/github/v/release/CodebuffAI/freebuff) ⭐ 14,883 — License: Apache-2.0
 - [OpenChamber](https://github.com/openchamber/openchamber) — ![Latest tag](https://img.shields.io/github/v/tag/openchamber/openchamber) ![Latest release](https://img.shields.io/github/v/release/openchamber/openchamber) ⭐ 13,859 — License: MIT
 - [OpenGSD](https://github.com/open-gsd/gsd-core) — ![Latest tag](https://img.shields.io/github/v/tag/open-gsd/gsd-core) ![Latest release](https://img.shields.io/github/v/release/open-gsd/gsd-core) ⭐ 12,402 — Git. Ship. Done (SDD) — License: MIT
 - [Floorplan](https://github.com/haydenschmitty/floorplan) — ![Latest tag](https://img.shields.io/github/v/tag/haydenschmitty/floorplan) ![Latest release](https://img.shields.io/github/v/release/haydenschmitty/floorplan) ⭐ 8,488 — Interactive, plain-English maps of your codebase drawn by Claude or Codex to show how your app fits together — License: MIT
@@ -90,7 +90,7 @@ xychart-beta horizontal
 
 #### Generative AI
 
-- [Ollama](https://github.com/ollama/ollama) — ![Latest tag](https://img.shields.io/github/v/tag/ollama/ollama) ![Latest release](https://img.shields.io/github/v/release/ollama/ollama) ⭐ 190,663 — License: MIT
+- [Ollama](https://github.com/ollama/ollama) — ![Latest tag](https://img.shields.io/github/v/tag/ollama/ollama) ![Latest release](https://img.shields.io/github/v/release/ollama/ollama) ⭐ 190,664 — License: MIT
 - [vLLM](https://github.com/vllm-project/vllm) — ![Latest tag](https://img.shields.io/github/v/tag/vllm-project/vllm) ![Latest release](https://img.shields.io/github/v/release/vllm-project/vllm) ⭐ 99,120 — License: Apache-2.0
 - [GPT4All](https://github.com/nomic-ai/gpt4all) — ![Latest tag](https://img.shields.io/github/v/tag/nomic-ai/gpt4all) ![Latest release](https://img.shields.io/github/v/release/nomic-ai/gpt4all) ⭐ 77,329 — License: MIT
 - [LocalAI](https://github.com/mudler/LocalAI) — ![Latest tag](https://img.shields.io/github/v/tag/mudler/LocalAI) ![Latest release](https://img.shields.io/github/v/release/mudler/LocalAI) ⭐ 50,958 — License: MIT
@@ -100,24 +100,24 @@ xychart-beta horizontal
 #### Harness
 
 - [Deepseek Harness](https://github.com/deepseek-ai/deepseek-harness) — ![Latest tag](https://img.shields.io/github/v/tag/deepseek-ai/deepseek-harness) ![Latest release](https://img.shields.io/github/v/release/deepseek-ai/deepseek-harness) ⭐ 297,294 — Everything is a Plugin — License: MIT
-- [Opencode](https://github.com/anomalyco/opencode) — ![Latest tag](https://img.shields.io/github/v/tag/anomalyco/opencode) ![Latest release](https://img.shields.io/github/v/release/anomalyco/opencode) ⭐ 234,286 — The open source coding agent — License: MIT
+- [Opencode](https://github.com/anomalyco/opencode) — ![Latest tag](https://img.shields.io/github/v/tag/anomalyco/opencode) ![Latest release](https://img.shields.io/github/v/release/anomalyco/opencode) ⭐ 234,288 — The open source coding agent — License: MIT
 - [ZCode](https://github.com/zai-org/ZCode) — ![Latest tag](https://img.shields.io/github/v/tag/zai-org/ZCode) ![Latest release](https://img.shields.io/github/v/release/zai-org/ZCode) ⭐ 9,232 — AI coding workspace with desktop, web, and terminal agent interfaces — License: Apache-2.0
 - [Oh My Hermes](https://github.com/rlaope/oh-my-hermes) — ![Latest tag](https://img.shields.io/github/v/tag/rlaope/oh-my-hermes) ![Latest release](https://img.shields.io/github/v/release/rlaope/oh-my-hermes) ⭐ 6,778 — Operating layer for Hermes Agent that runs parallel AI coworkers, each with its own skill and model — License: MIT
 - [Awesome Harness Engineering](https://github.com/walkinglabs/awesome-harness-engineering) — ![Latest tag](https://img.shields.io/github/v/tag/walkinglabs/awesome-harness-engineering) ![Latest release](https://img.shields.io/github/v/release/walkinglabs/awesome-harness-engineering) ⭐ 4,918 — Awesome tools & guides for harness engineering — License: CC0-1.0
-- [Opencrabs](https://github.com/opencrabs/opencrabs) — ![Latest tag](https://img.shields.io/github/v/tag/opencrabs/opencrabs) ![Latest release](https://img.shields.io/github/v/release/opencrabs/opencrabs) ⭐ 1,056 — The all-in-one AI agent — License: MIT
+- [Opencrabs](https://github.com/opencrabs/opencrabs) — ![Latest tag](https://img.shields.io/github/v/tag/opencrabs/opencrabs) ![Latest release](https://img.shields.io/github/v/release/opencrabs/opencrabs) ⭐ 1,057 — The all-in-one AI agent — License: MIT
 - [Har](https://github.com/os-factory/har) — ![Latest tag](https://img.shields.io/github/v/tag/os-factory/har) ![Latest release](https://img.shields.io/github/v/release/os-factory/har) ⭐ 154 — Software factory workflows  — License: Apache-2.0
 
 #### Personal AI Assistant
 
-- [OpenClaw](https://github.com/openclaw/openclaw) — ![Latest tag](https://img.shields.io/github/v/tag/openclaw/openclaw) ![Latest release](https://img.shields.io/github/v/release/openclaw/openclaw) ⭐ 396,422 — License: MIT
+- [OpenClaw](https://github.com/openclaw/openclaw) — ![Latest tag](https://img.shields.io/github/v/tag/openclaw/openclaw) ![Latest release](https://img.shields.io/github/v/release/openclaw/openclaw) ⭐ 396,421 — License: MIT
 - [Nanobot](https://github.com/HKUDS/nanobot) — ![Latest tag](https://img.shields.io/github/v/tag/HKUDS/nanobot) ![Latest release](https://img.shields.io/github/v/release/HKUDS/nanobot) ⭐ 50,860 — License: MIT
-- [Freefall](https://github.com/walidboulanouar/freefall) — ![Latest tag](https://img.shields.io/github/v/tag/walidboulanouar/freefall) ![Latest release](https://img.shields.io/github/v/release/walidboulanouar/freefall) ⭐ 31,159 — Open-source voice and screen agent for macOS that controls the desktop by voice and works with any model — License: MIT
-- [Rakazo](https://github.com/elie222/rakazo) — ![Latest tag](https://img.shields.io/github/v/tag/elie222/rakazo) ![Latest release](https://img.shields.io/github/v/release/elie222/rakazo) ⭐ 12,103 — Open-source, self-hosted persistent AI teammates with memory, routines, sandboxes, computer and browser use, and MCP integrations — License: Apache-2.0
-- [Opensky](https://github.com/saadkamal/opensky) — ![Latest tag](https://img.shields.io/github/v/tag/saadkamal/opensky) ![Latest release](https://img.shields.io/github/v/release/saadkamal/opensky) ⭐ 5,766 — Open-source AI desktop agent for macOS, Windows and Linux that controls the desktop by voice or text, with ChatGPT, Gemini Live or offline Ollama and Whisper — License: MIT
+- [Freefall](https://github.com/walidboulanouar/freefall) — ![Latest tag](https://img.shields.io/github/v/tag/walidboulanouar/freefall) ![Latest release](https://img.shields.io/github/v/release/walidboulanouar/freefall) ⭐ 31,177 — Open-source voice and screen agent for macOS that controls the desktop by voice and works with any model — License: MIT
+- [Rakazo](https://github.com/elie222/rakazo) — ![Latest tag](https://img.shields.io/github/v/tag/elie222/rakazo) ![Latest release](https://img.shields.io/github/v/release/elie222/rakazo) ⭐ 12,104 — Open-source, self-hosted persistent AI teammates with memory, routines, sandboxes, computer and browser use, and MCP integrations — License: Apache-2.0
+- [Opensky](https://github.com/saadkamal/opensky) — ![Latest tag](https://img.shields.io/github/v/tag/saadkamal/opensky) ![Latest release](https://img.shields.io/github/v/release/saadkamal/opensky) ⭐ 5,767 — Open-source AI desktop agent for macOS, Windows and Linux that controls the desktop by voice or text, with ChatGPT, Gemini Live or offline Ollama and Whisper — License: MIT
 
 #### Skill
 
-- [Diagram Design](https://github.com/cathrynlavery/diagram-design) — ![Latest tag](https://img.shields.io/github/v/tag/cathrynlavery/diagram-design) ![Latest release](https://img.shields.io/github/v/release/cathrynlavery/diagram-design) ⭐ 82,883 — Agent skill for editorial diagram design across 52 diagram types, outputting self-contained HTML and SVG — License: MIT
+- [Diagram Design](https://github.com/cathrynlavery/diagram-design) — ![Latest tag](https://img.shields.io/github/v/tag/cathrynlavery/diagram-design) ![Latest release](https://img.shields.io/github/v/release/cathrynlavery/diagram-design) ⭐ 82,884 — Agent skill for editorial diagram design across 52 diagram types, outputting self-contained HTML and SVG — License: MIT
 - [skills](https://github.com/vercel-labs/skills) — ![Latest tag](https://img.shields.io/github/v/tag/vercel-labs/skills) ![Latest release](https://img.shields.io/github/v/release/vercel-labs/skills) ⭐ 44,202 — CLI for the open agent skills ecosystem — License: MIT
 - [Video Shortcraft](https://github.com/Vincentwei1021/video-shotcraft) — ![Latest tag](https://img.shields.io/github/v/tag/Vincentwei1021/video-shotcraft) ![Latest release](https://img.shields.io/github/v/release/Vincentwei1021/video-shotcraft) ⭐ 27,859 — Cinematic product videos with Remotion — License: Apache-2.0
 - [TypeSafe Skills](https://github.com/typesafe-ai/skills) — ![Latest tag](https://img.shields.io/github/v/tag/typesafe-ai/skills) ![Latest release](https://img.shields.io/github/v/release/typesafe-ai/skills) ⭐ 2,957 — Agent skills for building with TypeSafe's System One API — License: MIT
@@ -130,7 +130,7 @@ xychart-beta horizontal
 
 #### UI
 
-- [CopilotKit](https://github.com/CopilotKit/CopilotKit) — ![Latest tag](https://img.shields.io/github/v/tag/CopilotKit/CopilotKit) ![Latest release](https://img.shields.io/github/v/release/CopilotKit/CopilotKit) ⭐ 39,326 — License: MIT
+- [CopilotKit](https://github.com/CopilotKit/CopilotKit) — ![Latest tag](https://img.shields.io/github/v/tag/CopilotKit/CopilotKit) ![Latest release](https://img.shields.io/github/v/release/CopilotKit/CopilotKit) ⭐ 39,327 — License: MIT
 - [AionUi](https://github.com/iOfficeAI/AionUi) — ![Latest tag](https://img.shields.io/github/v/tag/iOfficeAI/AionUi) ![Latest release](https://img.shields.io/github/v/release/iOfficeAI/AionUi) ⭐ 34,929 — License: Apache-2.0
 - [AG UI](https://github.com/ag-ui-protocol/ag-ui) — ![Latest tag](https://img.shields.io/github/v/tag/ag-ui-protocol/ag-ui) ![Latest release](https://img.shields.io/github/v/release/ag-ui-protocol/ag-ui) ⭐ 23,079 — License: MIT
 - [Assistant UI](https://github.com/assistant-ui/assistant-ui) — ![Latest tag](https://img.shields.io/github/v/tag/assistant-ui/assistant-ui) ![Latest release](https://img.shields.io/github/v/release/assistant-ui/assistant-ui) ⭐ 13,686 — License: MIT
@@ -168,7 +168,7 @@ xychart-beta horizontal
 - [Gatsby](https://github.com/gatsbyjs/gatsby) — ![Latest tag](https://img.shields.io/github/v/tag/gatsbyjs/gatsby) ![Latest release](https://img.shields.io/github/v/release/gatsbyjs/gatsby) ⭐ 55,902 — License: MIT
 - [Meteor](https://github.com/meteor/meteor) — ![Latest tag](https://img.shields.io/github/v/tag/meteor/meteor) ![Latest release](https://img.shields.io/github/v/release/meteor/meteor) ⭐ 44,777
 - [Kong](https://github.com/Kong/kong) — ![Latest tag](https://img.shields.io/github/v/tag/Kong/kong) ![Latest release](https://img.shields.io/github/v/release/Kong/kong) ⭐ 44,509 — License: Apache-2.0
-- [Fastify](https://github.com/fastify/fastify) — ![Latest tag](https://img.shields.io/github/v/tag/fastify/fastify) ![Latest release](https://img.shields.io/github/v/release/fastify/fastify) ⭐ 37,523 — License: MIT
+- [Fastify](https://github.com/fastify/fastify) — ![Latest tag](https://img.shields.io/github/v/tag/fastify/fastify) ![Latest release](https://img.shields.io/github/v/release/fastify/fastify) ⭐ 37,524 — License: MIT
 - [Hono](https://github.com/honojs/hono) — ![Latest tag](https://img.shields.io/github/v/tag/honojs/hono) ![Latest release](https://img.shields.io/github/v/release/honojs/hono) ⭐ 33,444 — License: MIT
 - [SST](https://github.com/anomalyco/sst) — ![Latest tag](https://img.shields.io/github/v/tag/anomalyco/sst) ![Latest release](https://img.shields.io/github/v/release/anomalyco/sst) ⭐ 26,497 — License: MIT
 - [Rocket](https://github.com/rwf2/Rocket) — ![Latest tag](https://img.shields.io/github/v/tag/rwf2/Rocket) ![Latest release](https://img.shields.io/github/v/release/rwf2/Rocket) ⭐ 25,847
@@ -227,8 +227,8 @@ xychart-beta horizontal
 
 - [Caddy](https://github.com/caddyserver/caddy) — ![Latest tag](https://img.shields.io/github/v/tag/caddyserver/caddy) ![Latest release](https://img.shields.io/github/v/release/caddyserver/caddy) ⭐ 80,229 — License: Apache-2.0
 - [Coolify](https://github.com/coollabsio/coolify) — ![Latest tag](https://img.shields.io/github/v/tag/coollabsio/coolify) ![Latest release](https://img.shields.io/github/v/release/coollabsio/coolify) ⭐ 68,451 — Open-source, self-hostable PaaS (alternative to Vercel, Heroku and Netlify) for deploying apps, databases and one-click services on your own servers — License: Apache-2.0
-- [PM2](https://github.com/Unitech/pm2) — ![Latest tag](https://img.shields.io/github/v/tag/Unitech/pm2) ![Latest release](https://img.shields.io/github/v/release/Unitech/pm2) ⭐ 43,343
-- [Dokploy](https://github.com/Dokploy/dokploy) — ![Latest tag](https://img.shields.io/github/v/tag/Dokploy/dokploy) ![Latest release](https://img.shields.io/github/v/release/Dokploy/dokploy) ⭐ 39,126 — Open-source, self-hostable alternative to Vercel, Netlify and Heroku for deploying apps and databases with Docker
+- [PM2](https://github.com/Unitech/pm2) — ![Latest tag](https://img.shields.io/github/v/tag/Unitech/pm2) ![Latest release](https://img.shields.io/github/v/release/Unitech/pm2) ⭐ 43,344
+- [Dokploy](https://github.com/Dokploy/dokploy) — ![Latest tag](https://img.shields.io/github/v/tag/Dokploy/dokploy) ![Latest release](https://img.shields.io/github/v/release/Dokploy/dokploy) ⭐ 39,125 — Open-source, self-hostable alternative to Vercel, Netlify and Heroku for deploying apps and databases with Docker
 - [Portainer](https://github.com/portainer/portainer) — ![Latest tag](https://img.shields.io/github/v/tag/portainer/portainer) ![Latest release](https://img.shields.io/github/v/release/portainer/portainer) ⭐ 39,010 — License: Zlib
 - [1Panel](https://github.com/1Panel-dev/1Panel) — ![Latest tag](https://img.shields.io/github/v/tag/1Panel-dev/1Panel) ![Latest release](https://img.shields.io/github/v/release/1Panel-dev/1Panel) ⭐ 37,667 — Modern, open-source Linux server management panel for managing websites, databases, containers and files, also used to manage AI servers — License: GPL-3.0
 - [Nginx](https://github.com/nginx/nginx) — ![Latest tag](https://img.shields.io/github/v/tag/nginx/nginx) ![Latest release](https://img.shields.io/github/v/release/nginx/nginx) ⭐ 34,529 — License: BSD-2-Clause
@@ -287,7 +287,7 @@ xychart-beta horizontal
 
 #### Python
 
-- [UV](https://github.com/astral-sh/uv) — ![Latest tag](https://img.shields.io/github/v/tag/astral-sh/uv) ![Latest release](https://img.shields.io/github/v/release/astral-sh/uv) ⭐ 93,449 — License: Apache-2.0
+- [UV](https://github.com/astral-sh/uv) — ![Latest tag](https://img.shields.io/github/v/tag/astral-sh/uv) ![Latest release](https://img.shields.io/github/v/release/astral-sh/uv) ⭐ 93,450 — License: Apache-2.0
 
 </details>
 
@@ -304,7 +304,7 @@ xychart-beta horizontal
 - [React](https://github.com/react/react) — ![Latest tag](https://img.shields.io/github/v/tag/react/react) ![Latest release](https://img.shields.io/github/v/release/react/react) ⭐ 251,499 — License: MIT
 - [Vue](https://github.com/vuejs/vue) — ![Latest tag](https://img.shields.io/github/v/tag/vuejs/vue) ![Latest release](https://img.shields.io/github/v/release/vuejs/vue) ⭐ 210,604 — License: MIT
 - [Bootstrap](https://github.com/twbs/bootstrap) — ![Latest tag](https://img.shields.io/github/v/tag/twbs/bootstrap) ![Latest release](https://img.shields.io/github/v/release/twbs/bootstrap) ⭐ 175,212 — License: MIT
-- [Next](https://github.com/vercel/next.js) — ![Latest tag](https://img.shields.io/github/v/tag/vercel/next.js) ![Latest release](https://img.shields.io/github/v/release/vercel/next.js) ⭐ 144,057 — License: MIT
+- [Next](https://github.com/vercel/next.js) — ![Latest tag](https://img.shields.io/github/v/tag/vercel/next.js) ![Latest release](https://img.shields.io/github/v/release/vercel/next.js) ⭐ 144,058 — License: MIT
 - [Shadcn](https://github.com/shadcn-ui/ui) — ![Latest tag](https://img.shields.io/github/v/tag/shadcn-ui/ui) ![Latest release](https://img.shields.io/github/v/release/shadcn-ui/ui) ⭐ 130,988 — License: MIT
 - [Ant Design](https://github.com/ant-design/ant-design) — ![Latest tag](https://img.shields.io/github/v/tag/ant-design/ant-design) ![Latest release](https://img.shields.io/github/v/release/ant-design/ant-design) ⭐ 100,662 — License: MIT
 - [Tailwind](https://github.com/tailwindlabs/tailwindcss) — ![Latest tag](https://img.shields.io/github/v/tag/tailwindlabs/tailwindcss) ![Latest release](https://img.shields.io/github/v/release/tailwindlabs/tailwindcss) ⭐ 99,193 — License: MIT
@@ -321,7 +321,7 @@ xychart-beta horizontal
 - [Prime](https://github.com/primefaces/primereact) — ![Latest tag](https://img.shields.io/github/v/tag/primefaces/primereact) ![Latest release](https://img.shields.io/github/v/release/primefaces/primereact) ⭐ 8,310 — License: MIT
 - [VSCode Icons](https://github.com/vscode-icons/vscode-icons) — ![Latest tag](https://img.shields.io/github/v/tag/vscode-icons/vscode-icons) ![Latest release](https://img.shields.io/github/v/release/vscode-icons/vscode-icons) ⭐ 5,201 — VS Code extension that adds file and folder icon themes — License: MIT
 - [One](https://github.com/onejs/one) — ![Latest tag](https://img.shields.io/github/v/tag/onejs/one) ![Latest release](https://img.shields.io/github/v/release/onejs/one) ⭐ 4,779 — License: MIT
-- [AffectUI](https://github.com/flohoeller/affectui) — ![Latest tag](https://img.shields.io/github/v/tag/flohoeller/affectui) ![Latest release](https://img.shields.io/github/v/release/flohoeller/affectui) ⭐ 1,833 — License: MIT
+- [AffectUI](https://github.com/flohoeller/affectui) — ![Latest tag](https://img.shields.io/github/v/tag/flohoeller/affectui) ![Latest release](https://img.shields.io/github/v/release/flohoeller/affectui) ⭐ 1,834 — License: MIT
 - [Codicons](https://github.com/microsoft/vscode-codicons) — ![Latest tag](https://img.shields.io/github/v/tag/microsoft/vscode-codicons) ![Latest release](https://img.shields.io/github/v/release/microsoft/vscode-codicons) ⭐ 1,185 — Visual Studio Code icon set converted into an icon font — License: CC-BY-4.0
 - [Nitro UI](https://github.com/nitrosh/nitro-ui) — ![Latest tag](https://img.shields.io/github/v/tag/nitrosh/nitro-ui) ![Latest release](https://img.shields.io/github/v/release/nitrosh/nitro-ui) ⭐ 10 — Create HTML with Python classes instead of strings, with type safety, autocomplete support, and zero dependencies — License: BSD-3-Clause
 
@@ -362,7 +362,7 @@ xychart-beta horizontal
 
 - [Playwright](https://github.com/microsoft/playwright) — ![Latest tag](https://img.shields.io/github/v/tag/microsoft/playwright) ![Latest release](https://img.shields.io/github/v/release/microsoft/playwright) ⭐ 102,865 — License: Apache-2.0
 - [Cypress](https://github.com/cypress-io/cypress) — ![Latest tag](https://img.shields.io/github/v/tag/cypress-io/cypress) ![Latest release](https://img.shields.io/github/v/release/cypress-io/cypress) ⭐ 51,076 — License: MIT
-- [Sentry](https://github.com/getsentry/sentry) — ![Latest tag](https://img.shields.io/github/v/tag/getsentry/sentry) ![Latest release](https://img.shields.io/github/v/release/getsentry/sentry) ⭐ 46,006
+- [Sentry](https://github.com/getsentry/sentry) — ![Latest tag](https://img.shields.io/github/v/tag/getsentry/sentry) ![Latest release](https://img.shields.io/github/v/release/getsentry/sentry) ⭐ 46,007
 - [Jest](https://github.com/jestjs/jest) — ![Latest tag](https://img.shields.io/github/v/tag/jestjs/jest) ![Latest release](https://img.shields.io/github/v/release/jestjs/jest) ⭐ 45,458 — License: MIT
 - [Zod](https://github.com/colinhacks/zod) — ![Latest tag](https://img.shields.io/github/v/tag/colinhacks/zod) ![Latest release](https://img.shields.io/github/v/release/colinhacks/zod) ⭐ 44,601 — License: MIT
 - [Polly.JS](https://github.com/Netflix/pollyjs) — ![Latest tag](https://img.shields.io/github/v/tag/Netflix/pollyjs) ![Latest release](https://img.shields.io/github/v/release/Netflix/pollyjs) ⭐ 10,250 — Record, replay, and stub HTTP interactions for deterministic JavaScript tests — License: Apache-2.0
@@ -398,7 +398,7 @@ xychart-beta horizontal
 
 #### Access Proxy
 
-- [Pangolin](https://github.com/fosrl/pangolin) — ![Latest tag](https://img.shields.io/github/v/tag/fosrl/pangolin) ![Latest release](https://img.shields.io/github/v/release/fosrl/pangolin) ⭐ 24,328 — Open-source reverse proxy and VPN replacement built on WireGuard for identity-aware, zero-trust access to private apps and servers without opening ports
+- [Pangolin](https://github.com/fosrl/pangolin) — ![Latest tag](https://img.shields.io/github/v/tag/fosrl/pangolin) ![Latest release](https://img.shields.io/github/v/release/fosrl/pangolin) ⭐ 24,327 — Open-source reverse proxy and VPN replacement built on WireGuard for identity-aware, zero-trust access to private apps and servers without opening ports
 - [Pomerium](https://github.com/pomerium/pomerium) — ![Latest tag](https://img.shields.io/github/v/tag/pomerium/pomerium) ![Latest release](https://img.shields.io/github/v/release/pomerium/pomerium) ⭐ 5,144 — Identity and context-aware access proxy for zero-trust access to internal apps and services — License: Apache-2.0
 
 #### Password Manager
@@ -423,13 +423,13 @@ xychart-beta horizontal
 
 - [n8n](https://github.com/n8n-io/n8n) — ![Latest tag](https://img.shields.io/github/v/tag/n8n-io/n8n) ![Latest release](https://img.shields.io/github/v/release/n8n-io/n8n) ⭐ 214,615
 - [Oh My Zsh](https://github.com/ohmyzsh/ohmyzsh) — ![Latest tag](https://img.shields.io/github/v/tag/ohmyzsh/ohmyzsh) ![Latest release](https://img.shields.io/github/v/release/ohmyzsh/ohmyzsh) ⭐ 191,362 — License: MIT
-- [Free for Dev](https://github.com/ripienaar/free-for-dev) — ![Latest tag](https://img.shields.io/github/v/tag/ripienaar/free-for-dev) ![Latest release](https://img.shields.io/github/v/release/ripienaar/free-for-dev) ⭐ 145,926
+- [Free for Dev](https://github.com/ripienaar/free-for-dev) — ![Latest tag](https://img.shields.io/github/v/tag/ripienaar/free-for-dev) ![Latest release](https://img.shields.io/github/v/release/ripienaar/free-for-dev) ⭐ 145,928
 - [Excalidraw](https://github.com/excalidraw/excalidraw) — ![Latest tag](https://img.shields.io/github/v/tag/excalidraw/excalidraw) ![Latest release](https://img.shields.io/github/v/release/excalidraw/excalidraw) ⭐ 137,658 — License: MIT
 - [Three](https://github.com/mrdoob/three.js) — ![Latest tag](https://img.shields.io/github/v/tag/mrdoob/three.js) ![Latest release](https://img.shields.io/github/v/release/mrdoob/three.js) ⭐ 121,637 — License: MIT
 - [Storybook](https://github.com/storybookjs/storybook) — ![Latest tag](https://img.shields.io/github/v/tag/storybookjs/storybook) ![Latest release](https://img.shields.io/github/v/release/storybookjs/storybook) ⭐ 91,994 — License: MIT
 - [Remotion](https://github.com/remotion-dev/remotion) — ![Latest tag](https://img.shields.io/github/v/tag/remotion-dev/remotion) ![Latest release](https://img.shields.io/github/v/release/remotion-dev/remotion) ⭐ 80,269
 - [Anime](https://github.com/juliangarnier/anime) — ![Latest tag](https://img.shields.io/github/v/tag/juliangarnier/anime) ![Latest release](https://img.shields.io/github/v/release/juliangarnier/anime) ⭐ 76,133 — License: MIT
-- [Reveal](https://github.com/hakimel/reveal.js) — ![Latest tag](https://img.shields.io/github/v/tag/hakimel/reveal.js) ![Latest release](https://img.shields.io/github/v/release/hakimel/reveal.js) ⭐ 72,797 — License: MIT
+- [Reveal](https://github.com/hakimel/reveal.js) — ![Latest tag](https://img.shields.io/github/v/tag/hakimel/reveal.js) ![Latest release](https://img.shields.io/github/v/release/hakimel/reveal.js) ⭐ 72,798 — License: MIT
 - [Typst](https://github.com/typst/typst) — ![Latest tag](https://img.shields.io/github/v/tag/typst/typst) ![Latest release](https://img.shields.io/github/v/release/typst/typst) ⭐ 57,951 — License: Apache-2.0
 - [Slidev](https://github.com/slidevjs/slidev) — ![Latest tag](https://img.shields.io/github/v/tag/slidevjs/slidev) ![Latest release](https://img.shields.io/github/v/release/slidevjs/slidev) ⭐ 49,881 — License: MIT
 - [Dayjs](https://github.com/iamkun/dayjs) — ![Latest tag](https://img.shields.io/github/v/tag/iamkun/dayjs) ![Latest release](https://img.shields.io/github/v/release/iamkun/dayjs) ⭐ 48,618 — License: MIT
@@ -471,7 +471,7 @@ xychart-beta horizontal
 
 #### Video
 
-- [Hyperframes](https://github.com/heygen-com/hyperframes) — ![Latest tag](https://img.shields.io/github/v/tag/heygen-com/hyperframes) ![Latest release](https://img.shields.io/github/v/release/heygen-com/hyperframes) ⭐ 110,219 — Open-source AI video editor and HTML-to-video rendering framework — License: Apache-2.0
+- [Hyperframes](https://github.com/heygen-com/hyperframes) — ![Latest tag](https://img.shields.io/github/v/tag/heygen-com/hyperframes) ![Latest release](https://img.shields.io/github/v/release/heygen-com/hyperframes) ⭐ 110,221 — Open-source AI video editor and HTML-to-video rendering framework — License: Apache-2.0
 
 #### Visual
 
