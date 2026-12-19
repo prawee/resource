@@ -29,7 +29,7 @@ STAR_LINE_RE = re.compile(
 MARKDOWN_SPECIAL_RE = re.compile(r"([\\\[\]*_`<>])")
 
 REQUIRED_FIELDS = ("name", "category", "repository")
-OPTIONAL_FIELDS = ("subcategory", "description")
+OPTIONAL_FIELDS = ("subcategory", "description", "license")
 # GitHub REST allows 60 unauthenticated requests/hour; leave headroom.
 MAX_UNAUTHENTICATED_REQUESTS = 50
 BATCH_SIZE = 40
@@ -70,6 +70,7 @@ def read_tools():
         seen[canonical] = path
         for optional in OPTIONAL_FIELDS:
             fields.setdefault(optional, "")
+        fields["_path"] = path
         tools.append(fields)
     return tools
 
@@ -194,6 +195,68 @@ def fetch_stars(tools, offline=False):
     return rest_stars(tools)
 
 
+def github_token():
+    return os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+
+
+def rest_license(repository, token):
+    """Return the SPDX id GitHub reports for a repository, or None if unresolved."""
+    headers = {"Accept": "application/vnd.github+json", "User-Agent": "resource-readme-builder"}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    request = urllib.request.Request("https://api.github.com/repos/" + repository, headers=headers)
+    try:
+        with open_with_retry(request) as response:
+            data = json.load(response)
+    except urllib.error.HTTPError as exc:
+        if exc.code == 404:
+            print(f"GitHub REST: {repository} not found; license left unset", file=sys.stderr)
+            return None
+        raise
+    spdx = (data.get("license") or {}).get("spdx_id")
+    if not spdx or spdx == "NOASSERTION":
+        print(f"GitHub REST: {repository} has no recognised license; license left unset", file=sys.stderr)
+        return None
+    return spdx
+
+
+def set_license_field(path, spdx):
+    """Insert a license line after the last front-matter key, keeping the rest byte-identical."""
+    text = path.read_text(encoding="utf-8")
+    match = FRONT_MATTER_RE.search(text)
+    if not match:
+        raise ValueError(f"Missing front matter in {path}")
+    block = match.group(1)
+    lines = block.splitlines()
+    last_key = max(i for i, line in enumerate(lines) if ":" in line and not line.lstrip().startswith("#"))
+    lines.insert(last_key + 1, f'license: "{spdx}"')
+    new_block = "\n".join(lines)
+    if new_block == block:
+        return False
+    path.write_text(text[: match.start(1)] + new_block + text[match.end(1) :], encoding="utf-8")
+    return True
+
+
+def fill_licenses(tools):
+    """Add a license field to records that lack one; returns (updated, unresolved)."""
+    token = github_token()
+    if not token:
+        raise SystemExit("--licenses needs GITHUB_TOKEN or GH_TOKEN; unauthenticated REST allows only 60 requests/hour.")
+    pending = [tool for tool in tools if not tool["license"]]
+    updated = unresolved = 0
+    for index, tool in enumerate(pending, 1):
+        repository = tool["repository"]
+        spdx = rest_license(repository, token)
+        if spdx is None:
+            unresolved += 1
+        elif set_license_field(tool["_path"], spdx):
+            updated += 1
+        if index % 25 == 0:
+            print(f"Checked {index}/{len(pending)} record(s).", file=sys.stderr)
+        time.sleep(0.05)
+    return updated, unresolved, len(pending)
+
+
 def slugify(value):
     return re.sub(r"[^a-z0-9 -]", "", value.casefold()).replace(" ", "-")
 
@@ -256,6 +319,8 @@ def make_readme(tools, stars):
                 lines.extend([f"#### {md_escape(subcategory)}", ""])
             for tool in sorted(grouped[subcategory], key=lambda t: (-(t["stars"] or 0), t["name"].casefold())):
                 desc = f" — {md_escape(tool['description'])}" if tool["description"] else ""
+                if tool["license"]:
+                    desc += f" — License: {md_escape(tool['license'])}"
                 repository = tool["repository"]
                 tag = f"![Latest tag](https://img.shields.io/github/v/tag/{repository})"
                 release = f"![Latest release](https://img.shields.io/github/v/release/{repository})"
@@ -289,6 +354,7 @@ def make_readme(tools, stars):
         'subcategory: "Optional group"',
         'repository: "owner/repository"',
         'description: "Optional short description"',
+        'license: "Optional SPDX identifier"',
         "---",
         "",
         "Notes about the tool can go here.",
@@ -304,10 +370,19 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--offline", action="store_true", help="reuse star counts from README.md instead of querying GitHub")
     parser.add_argument("--validate", action="store_true", help="validate tool records without writing README.md")
+    parser.add_argument(
+        "--licenses",
+        action="store_true",
+        help="fill the license field of records that lack one from the GitHub API (requires GITHUB_TOKEN)",
+    )
     args = parser.parse_args()
     tools = read_tools()
     if not tools:
         raise SystemExit("No Markdown tool records found in tools/.")
+    if args.licenses:
+        updated, unresolved, total = fill_licenses(tools)
+        print(f"License fill: {updated} record(s) updated, {unresolved} unresolved, {total} checked.")
+        return
     if args.validate:
         try:
             category_anchors(sorted({t["category"] for t in tools}, key=str.casefold))
