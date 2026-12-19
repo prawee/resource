@@ -70,6 +70,7 @@ def read_tools():
         seen[canonical] = path
         for optional in OPTIONAL_FIELDS:
             fields.setdefault(optional, "")
+        fields["_path"] = path
         tools.append(fields)
     return tools
 
@@ -241,14 +242,14 @@ def fill_licenses(tools):
     token = github_token()
     if not token:
         raise SystemExit("--licenses needs GITHUB_TOKEN or GH_TOKEN; unauthenticated REST allows only 60 requests/hour.")
-    pending = [tool for tool in tools if "license" not in tool]
+    pending = [tool for tool in tools if not tool["license"]]
     updated = unresolved = 0
     for index, tool in enumerate(pending, 1):
         repository = tool["repository"]
         spdx = rest_license(repository, token)
         if spdx is None:
             unresolved += 1
-        elif set_license_field(TOOLS_DIR / f"{repository.lower().replace('/', '-')}.md", spdx):
+        elif set_license_field(tool["_path"], spdx):
             updated += 1
         if index % 25 == 0:
             print(f"Checked {index}/{len(pending)} record(s).", file=sys.stderr)
