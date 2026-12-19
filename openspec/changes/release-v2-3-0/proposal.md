@@ -17,11 +17,12 @@ Since `v2.2.1`, `develop` has gained a new capability (the optional `license` fi
 
 ### Modified Capabilities
 
-- `release-process`: clarify that a release whose branch already contains `master` proceeds without conflict resolution, and that the release notes list both new tools and new capabilities.
+- `release-process`: extend "Release notes and tag" so that notes also describe any new or changed capability, not only new tools by category.
 
 ## Impact
 
 - Branch `chore/release-v2-3-0`, PR to `master`
 - GitHub Release and tag `v2.3.0` on `master`
 - `develop` after a back-merge from `master`
-- 7 new tool records and a `license` field on all 244 records reach `master`
+- 7 new tool records reach `master`, bringing the catalog to 244 records in 13 categories
+- a `license` field on all 244 records and license text in every matching README entry

@@ -6,15 +6,17 @@
 
 Why minor and not patch:
 
-- New user-visible behaviour: every README entry may now end with `— License: <SPDX>`, and `build_readme.py` gained a `--licenses` mode (+77 lines).
+- New user-visible behaviour: every README entry may now end with `— License: <SPDX>`, and `build_readme.py` gained a `--licenses` mode (+76/-1 lines).
 - New capability `tool-license` (3 requirements) synced into `openspec/specs/`.
 - 7 new catalog tools: Swarmpit, Dockhand, Opensky, Pangolin, 1Panel, Freefall, OpenWorkflow (244 records, 13 categories).
 
 Why not major: `license` is optional, entries without it render byte-identically, nothing was removed or renamed.
 
+The existing tag `v3.0` is not considered: it comes from the `openship` remote and is not in `develop`'s history, so continuing from it would skip the released line.
+
 ## Branch state
 
-`origin/master` is 5 commits ahead of `origin/develop` and `develop` is 32 ahead. The 5 master-only commits are all `chore: refresh repository stars`, so the merge is expected to conflict only in `README.md`.
+Measured when this change was planned: `origin/master` is 5 commits ahead of `origin/develop` and `develop` is 32 ahead. The 5 master-only commits are all `chore: refresh repository stars`, so the merge is expected to conflict only in `README.md`. Re-measure with `git rev-list --left-right --count origin/master...origin/develop` before starting step 1, since the README workflow may have added commits since.
 
 ## Steps
 
