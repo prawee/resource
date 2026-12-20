@@ -1,5 +1,9 @@
 # Resource catalog: editor instructions
 
+## Session start
+
+At the start of every session, before any other work, update the local checkout: `git fetch origin --prune`, then `git checkout develop && git pull --ff-only`. If the pull fails (diverged or conflicts), report the state and ask before doing anything else.
+
 ## OpenSpec-first workflow
 
 Every change to this project SHALL go through the OpenSpec lifecycle. No code or file changes without an OpenSpec change.
