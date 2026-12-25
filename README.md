@@ -11,8 +11,8 @@ The chart shows the number of projects in each category. Star badges are live; G
 ```mermaid
 xychart-beta horizontal
     x-axis "Category" ["AI", "Architecture", "Backend", "Database", "DevOps", "Document", "Environment", "Frontend", "Mobile", "Quality Assurance", "Reference", "Security", "Utils"]
-    y-axis "Repositories" 0 --> 94
-    bar [94, 4, 22, 16, 33, 8, 1, 24, 8, 13, 3, 8, 34]
+    y-axis "Repositories" 0 --> 95
+    bar [95, 4, 22, 16, 33, 8, 1, 24, 8, 13, 3, 8, 34]
 ```
 
 ## Categories
@@ -21,7 +21,7 @@ xychart-beta horizontal
 
 <a id="ai"></a>
 <details open>
-<summary>AI (94)</summary>
+<summary>AI (95)</summary>
 
 #### Agent
 
@@ -40,9 +40,9 @@ xychart-beta horizontal
 
 #### Coding
 
-- [Orca](https://github.com/stablyai/orca) — ![Latest tag](https://img.shields.io/github/v/tag/stablyai/orca) ![Latest release](https://img.shields.io/github/v/release/stablyai/orca) ⭐ 211,479 — License: MIT
+- [Orca](https://github.com/stablyai/orca) — ![Latest tag](https://img.shields.io/github/v/tag/stablyai/orca) ![Latest release](https://img.shields.io/github/v/release/stablyai/orca) ⭐ 211,484 — License: MIT
 - [Spec Kit](https://github.com/github/spec-kit) — ![Latest tag](https://img.shields.io/github/v/tag/github/spec-kit) ![Latest release](https://img.shields.io/github/v/release/github/spec-kit) ⭐ 156,849 — Toolkit to help you get started with SDD — License: MIT
-- [t3code](https://github.com/pingdotgg/t3code) — ![Latest tag](https://img.shields.io/github/v/tag/pingdotgg/t3code) ![Latest release](https://img.shields.io/github/v/release/pingdotgg/t3code) ⭐ 111,228 — License: MIT
+- [t3code](https://github.com/pingdotgg/t3code) — ![Latest tag](https://img.shields.io/github/v/tag/pingdotgg/t3code) ![Latest release](https://img.shields.io/github/v/release/pingdotgg/t3code) ⭐ 111,230 — License: MIT
 - [OpenSpec](https://github.com/Fission-AI/OpenSpec) — ![Latest tag](https://img.shields.io/github/v/tag/Fission-AI/OpenSpec) ![Latest release](https://img.shields.io/github/v/release/Fission-AI/OpenSpec) ⭐ 77,782 — Spec-driven development (SDD) — License: MIT
 - [Cline](https://github.com/cline/cline) — ![Latest tag](https://img.shields.io/github/v/tag/cline/cline) ![Latest release](https://img.shields.io/github/v/release/cline/cline) ⭐ 72,344 — Autonomous coding agent as an SDK, IDE extension, or CLI assistant — License: Apache-2.0
 - [BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) — ![Latest tag](https://img.shields.io/github/v/tag/bmad-code-org/BMAD-METHOD) ![Latest release](https://img.shields.io/github/v/release/bmad-code-org/BMAD-METHOD) ⭐ 57,322 — Breakthrough Method for Agile AI-Driven Development — License: MIT
@@ -102,7 +102,7 @@ xychart-beta horizontal
 #### Harness
 
 - [Deepseek Harness](https://github.com/deepseek-ai/deepseek-harness) — ![Latest tag](https://img.shields.io/github/v/tag/deepseek-ai/deepseek-harness) ![Latest release](https://img.shields.io/github/v/release/deepseek-ai/deepseek-harness) ⭐ 299,936 — Everything is a Plugin — License: MIT
-- [Opencode](https://github.com/anomalyco/opencode) — ![Latest tag](https://img.shields.io/github/v/tag/anomalyco/opencode) ![Latest release](https://img.shields.io/github/v/release/anomalyco/opencode) ⭐ 236,074 — The open source coding agent — License: MIT
+- [Opencode](https://github.com/anomalyco/opencode) — ![Latest tag](https://img.shields.io/github/v/tag/anomalyco/opencode) ![Latest release](https://img.shields.io/github/v/release/anomalyco/opencode) ⭐ 236,075 — The open source coding agent — License: MIT
 - [ZCode](https://github.com/zai-org/ZCode) — ![Latest tag](https://img.shields.io/github/v/tag/zai-org/ZCode) ![Latest release](https://img.shields.io/github/v/release/zai-org/ZCode) ⭐ 9,285 — AI coding workspace with desktop, web, and terminal agent interfaces — License: Apache-2.0
 - [Oh My Hermes](https://github.com/rlaope/oh-my-hermes) — ![Latest tag](https://img.shields.io/github/v/tag/rlaope/oh-my-hermes) ![Latest release](https://img.shields.io/github/v/release/rlaope/oh-my-hermes) ⭐ 6,859 — Operating layer for Hermes Agent that runs parallel AI coworkers, each with its own skill and model — License: MIT
 - [Awesome Harness Engineering](https://github.com/walkinglabs/awesome-harness-engineering) — ![Latest tag](https://img.shields.io/github/v/tag/walkinglabs/awesome-harness-engineering) ![Latest release](https://img.shields.io/github/v/release/walkinglabs/awesome-harness-engineering) ⭐ 4,937 — Awesome tools & guides for harness engineering — License: CC0-1.0
@@ -111,7 +111,7 @@ xychart-beta horizontal
 
 #### Personal AI Assistant
 
-- [OpenClaw](https://github.com/openclaw/openclaw) — ![Latest tag](https://img.shields.io/github/v/tag/openclaw/openclaw) ![Latest release](https://img.shields.io/github/v/release/openclaw/openclaw) ⭐ 396,757 — License: MIT
+- [OpenClaw](https://github.com/openclaw/openclaw) — ![Latest tag](https://img.shields.io/github/v/tag/openclaw/openclaw) ![Latest release](https://img.shields.io/github/v/release/openclaw/openclaw) ⭐ 396,758 — License: MIT
 - [Nanobot](https://github.com/HKUDS/nanobot) — ![Latest tag](https://img.shields.io/github/v/tag/HKUDS/nanobot) ![Latest release](https://img.shields.io/github/v/release/HKUDS/nanobot) ⭐ 50,985 — License: MIT
 - [Freefall](https://github.com/walidboulanouar/freefall) — ![Latest tag](https://img.shields.io/github/v/tag/walidboulanouar/freefall) ![Latest release](https://img.shields.io/github/v/release/walidboulanouar/freefall) ⭐ 42,909 — Open-source voice and screen agent for macOS that controls the desktop by voice and works with any model — License: MIT
 - [Rakazo](https://github.com/elie222/rakazo) — ![Latest tag](https://img.shields.io/github/v/tag/elie222/rakazo) ![Latest release](https://img.shields.io/github/v/release/elie222/rakazo) ⭐ 12,576 — Open-source, self-hosted persistent AI teammates with memory, routines, sandboxes, computer and browser use, and MCP integrations — License: Apache-2.0
@@ -119,9 +119,10 @@ xychart-beta horizontal
 
 #### Skill
 
-- [REA: Reverse Engineer Anything](https://github.com/morluto/rea) — ![Latest tag](https://img.shields.io/github/v/tag/morluto/rea) ![Latest release](https://img.shields.io/github/v/release/morluto/rea) ⭐ 510,099 — Agent skill and MCP server that lets a coding agent reverse engineer apps, games, and binaries locally with evidence — License: MIT
-- [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — ![Latest tag](https://img.shields.io/github/v/tag/nextlevelbuilder/ui-ux-pro-max-skill) ![Latest release](https://img.shields.io/github/v/release/nextlevelbuilder/ui-ux-pro-max-skill) ⭐ 170,430 — AI skill that supplies design intelligence, searchable UI styles, and reasoning rules for building professional UI/UX — License: MIT
-- [Impeccable](https://github.com/pbakaus/impeccable) — ![Latest tag](https://img.shields.io/github/v/tag/pbakaus/impeccable) ![Latest release](https://img.shields.io/github/v/release/pbakaus/impeccable) ⭐ 130,674 — Design skill set for coding agents that removes AI slop, critiques and audits interfaces, and polishes what ships — License: Apache-2.0
+- [REA: Reverse Engineer Anything](https://github.com/morluto/rea) — ![Latest tag](https://img.shields.io/github/v/tag/morluto/rea) ![Latest release](https://img.shields.io/github/v/release/morluto/rea) ⭐ 510,102 — Agent skill and MCP server that lets a coding agent reverse engineer apps, games, and binaries locally with evidence — License: MIT
+- [Ponytail](https://github.com/DietrichGebert/ponytail) — ![Latest tag](https://img.shields.io/github/v/tag/DietrichGebert/ponytail) ![Latest release](https://img.shields.io/github/v/release/DietrichGebert/ponytail) ⭐ 219,395 — Agent skill that makes coding agents write less code, favoring the simplest solution that works — License: MIT
+- [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — ![Latest tag](https://img.shields.io/github/v/tag/nextlevelbuilder/ui-ux-pro-max-skill) ![Latest release](https://img.shields.io/github/v/release/nextlevelbuilder/ui-ux-pro-max-skill) ⭐ 170,431 — AI skill that supplies design intelligence, searchable UI styles, and reasoning rules for building professional UI/UX — License: MIT
+- [Impeccable](https://github.com/pbakaus/impeccable) — ![Latest tag](https://img.shields.io/github/v/tag/pbakaus/impeccable) ![Latest release](https://img.shields.io/github/v/release/pbakaus/impeccable) ⭐ 130,675 — Design skill set for coding agents that removes AI slop, critiques and audits interfaces, and polishes what ships — License: Apache-2.0
 - [Humanizer](https://github.com/blader/humanizer) — ![Latest tag](https://img.shields.io/github/v/tag/blader/humanizer) ![Latest release](https://img.shields.io/github/v/release/blader/humanizer) ⭐ 84,250 — A skill that removes signs of AI-generated writing from text, making it read more natural and human — License: MIT
 - [Diagram Design](https://github.com/cathrynlavery/diagram-design) — ![Latest tag](https://img.shields.io/github/v/tag/cathrynlavery/diagram-design) ![Latest release](https://img.shields.io/github/v/release/cathrynlavery/diagram-design) ⭐ 83,944 — Agent skill for editorial diagram design across 52 diagram types, outputting self-contained HTML and SVG — License: MIT
 - [Hallmark](https://github.com/Nutlope/hallmark) — ![Latest tag](https://img.shields.io/github/v/tag/Nutlope/hallmark) ![Latest release](https://img.shields.io/github/v/release/Nutlope/hallmark) ⭐ 72,608 — Anti-AI-slop design skill for Claude Code, Cursor, and Codex — License: MIT
@@ -139,7 +140,7 @@ xychart-beta horizontal
 
 - [CopilotKit](https://github.com/CopilotKit/CopilotKit) — ![Latest tag](https://img.shields.io/github/v/tag/CopilotKit/CopilotKit) ![Latest release](https://img.shields.io/github/v/release/CopilotKit/CopilotKit) ⭐ 39,403 — License: MIT
 - [AionUi](https://github.com/iOfficeAI/AionUi) — ![Latest tag](https://img.shields.io/github/v/tag/iOfficeAI/AionUi) ![Latest release](https://img.shields.io/github/v/release/iOfficeAI/AionUi) ⭐ 35,021 — License: Apache-2.0
-- [AG UI](https://github.com/ag-ui-protocol/ag-ui) — ![Latest tag](https://img.shields.io/github/v/tag/ag-ui-protocol/ag-ui) ![Latest release](https://img.shields.io/github/v/release/ag-ui-protocol/ag-ui) ⭐ 23,923 — License: MIT
+- [AG UI](https://github.com/ag-ui-protocol/ag-ui) — ![Latest tag](https://img.shields.io/github/v/tag/ag-ui-protocol/ag-ui) ![Latest release](https://img.shields.io/github/v/release/ag-ui-protocol/ag-ui) ⭐ 23,924 — License: MIT
 - [Assistant UI](https://github.com/assistant-ui/assistant-ui) — ![Latest tag](https://img.shields.io/github/v/tag/assistant-ui/assistant-ui) ![Latest release](https://img.shields.io/github/v/release/assistant-ui/assistant-ui) ⭐ 13,763 — License: MIT
 - [Tambo](https://github.com/tambo-ai/tambo) — ![Latest tag](https://img.shields.io/github/v/tag/tambo-ai/tambo) ![Latest release](https://img.shields.io/github/v/release/tambo-ai/tambo) ⭐ 11,232 — License: MIT
 
@@ -344,7 +345,7 @@ xychart-beta horizontal
 - [Prime](https://github.com/primefaces/primereact) — ![Latest tag](https://img.shields.io/github/v/tag/primefaces/primereact) ![Latest release](https://img.shields.io/github/v/release/primefaces/primereact) ⭐ 8,311 — License: MIT
 - [VSCode Icons](https://github.com/vscode-icons/vscode-icons) — ![Latest tag](https://img.shields.io/github/v/tag/vscode-icons/vscode-icons) ![Latest release](https://img.shields.io/github/v/release/vscode-icons/vscode-icons) ⭐ 5,201 — VS Code extension that adds file and folder icon themes — License: MIT
 - [One](https://github.com/onejs/one) — ![Latest tag](https://img.shields.io/github/v/tag/onejs/one) ![Latest release](https://img.shields.io/github/v/release/onejs/one) ⭐ 4,845 — License: MIT
-- [AffectUI](https://github.com/flohoeller/affectui) — ![Latest tag](https://img.shields.io/github/v/tag/flohoeller/affectui) ![Latest release](https://img.shields.io/github/v/release/flohoeller/affectui) ⭐ 2,351 — License: MIT
+- [AffectUI](https://github.com/flohoeller/affectui) — ![Latest tag](https://img.shields.io/github/v/tag/flohoeller/affectui) ![Latest release](https://img.shields.io/github/v/release/flohoeller/affectui) ⭐ 2,352 — License: MIT
 - [Codicons](https://github.com/microsoft/vscode-codicons) — ![Latest tag](https://img.shields.io/github/v/tag/microsoft/vscode-codicons) ![Latest release](https://img.shields.io/github/v/release/microsoft/vscode-codicons) ⭐ 1,185 — Visual Studio Code icon set converted into an icon font — License: CC-BY-4.0
 - [Nitro UI](https://github.com/nitrosh/nitro-ui) — ![Latest tag](https://img.shields.io/github/v/tag/nitrosh/nitro-ui) ![Latest release](https://img.shields.io/github/v/release/nitrosh/nitro-ui) ⭐ 10 — Create HTML with Python classes instead of strings, with type safety, autocomplete support, and zero dependencies — License: BSD-3-Clause
 
@@ -451,7 +452,7 @@ xychart-beta horizontal
 - [Excalidraw](https://github.com/excalidraw/excalidraw) — ![Latest tag](https://img.shields.io/github/v/tag/excalidraw/excalidraw) ![Latest release](https://img.shields.io/github/v/release/excalidraw/excalidraw) ⭐ 138,029 — License: MIT
 - [Three](https://github.com/mrdoob/three.js) — ![Latest tag](https://img.shields.io/github/v/tag/mrdoob/three.js) ![Latest release](https://img.shields.io/github/v/release/mrdoob/three.js) ⭐ 122,577 — License: MIT
 - [Storybook](https://github.com/storybookjs/storybook) — ![Latest tag](https://img.shields.io/github/v/tag/storybookjs/storybook) ![Latest release](https://img.shields.io/github/v/release/storybookjs/storybook) ⭐ 92,091 — License: MIT
-- [Remotion](https://github.com/remotion-dev/remotion) — ![Latest tag](https://img.shields.io/github/v/tag/remotion-dev/remotion) ![Latest release](https://img.shields.io/github/v/release/remotion-dev/remotion) ⭐ 81,386 — License: Other
+- [Remotion](https://github.com/remotion-dev/remotion) — ![Latest tag](https://img.shields.io/github/v/tag/remotion-dev/remotion) ![Latest release](https://img.shields.io/github/v/release/remotion-dev/remotion) ⭐ 81,387 — License: Other
 - [Anime](https://github.com/juliangarnier/anime) — ![Latest tag](https://img.shields.io/github/v/tag/juliangarnier/anime) ![Latest release](https://img.shields.io/github/v/release/juliangarnier/anime) ⭐ 76,475 — License: MIT
 - [Reveal](https://github.com/hakimel/reveal.js) — ![Latest tag](https://img.shields.io/github/v/tag/hakimel/reveal.js) ![Latest release](https://img.shields.io/github/v/release/hakimel/reveal.js) ⭐ 72,818 — License: MIT
 - [Typst](https://github.com/typst/typst) — ![Latest tag](https://img.shields.io/github/v/tag/typst/typst) ![Latest release](https://img.shields.io/github/v/release/typst/typst) ⭐ 58,074 — License: Apache-2.0
