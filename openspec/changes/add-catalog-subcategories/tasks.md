@@ -6,25 +6,25 @@
 - [x] 1.2 Add `subcategory: "Documentation Platform"` to the 3 platform records: `GitbookIO/gitbook`, `outline/outline`, `siyuan-note/siyuan`. Verify: `grep -l 'subcategory: "Documentation Platform"' tools/*.md | wc -l` returns 3.
 - [x] 1.3 Validate and commit the `Document` group, then push. Verify: `python3 scripts/build_readme.py --validate` exits 0, and after the `update-readme.yml` run `README.md` shows both new `Document` subcategory headings.
 
-## 2. DevOps (27 records)
+## 2. DevOps (33 records)
 
-- [ ] 2.1 Add `subcategory: "Container Management"` to the 12 container UI/panel records: `1Panel-dev/1Panel`, `AmoabaKelvin/logdeck`, `Finsys/dockhand`, `getarcaneapp/arcane`, `louislam/dockge`, `ZingerLittleBee/dockerman.app`, `moghtech/komodo`, `portainer/portainer`, `rancher/rancher`, `swarmpit/swarmpit`, `Yacht-sh/Yacht`, `dyrector-io/dyrectorio`. Verify: `grep -l 'subcategory: "Container Management"' tools/*.md | wc -l` returns 12.
-- [ ] 2.2 Add `subcategory: "Deployment"` to `coollabsio/coolify`, `Dokploy/dokploy`, `kimdre/doco-cd`, `vercel/vercel`. Verify: the four records carry `subcategory: "Deployment"` and validation passes.
-- [ ] 2.3 Add `subcategory: "Local Development"` to `ddev/ddev`, `ministackorg/ministack`, `kool-dev/kool`. Verify: the three records carry `subcategory: "Local Development"` and validation passes.
-- [ ] 2.4 Add `subcategory: "Web Server"` to `caddyserver/caddy` and `nginx/nginx`, reusing the existing subcategory. Verify: `grep -l 'subcategory: "Web Server"' tools/*.md | wc -l` returns 2.
-- [ ] 2.5 Add the remaining single-record subcategories: `Process Manager` (`Unitech/pm2`), `Container Runtime` (`libracoder/kiri`), `Tunnel` (`andydunstall/piko`), `Cloud` (`fujiwara/awslim`, reusing the existing name), `Application` (`galette/docker`). Verify: `python3 scripts/build_readme.py --validate` exits 0 and no `DevOps` record lacks a subcategory.
-- [ ] 2.6 Validate and commit the `DevOps` group, then push. Verify: after the workflow run, `README.md` shows the new `DevOps` subcategory headings.
+- [x] 2.1 Add `subcategory: "Container Management"` to the 12 container UI/panel records: `1Panel-dev/1Panel`, `AmoabaKelvin/logdeck`, `Finsys/dockhand`, `getarcaneapp/arcane`, `louislam/dockge`, `ZingerLittleBee/dockerman.app`, `moghtech/komodo`, `portainer/portainer`, `rancher/rancher`, `swarmpit/swarmpit`, `Yacht-sh/Yacht`, `mikkovihonen/quadletman`. Verify: `grep -l 'subcategory: "Container Management"' tools/*.md | wc -l` returns 12.
+- [x] 2.2 Add `subcategory: "Deployment"` to `coollabsio/coolify`, `Dokploy/dokploy`, `kimdre/doco-cd`, `vercel/vercel`, `dyrector-io/dyrectorio`. Verify: the five records carry `subcategory: "Deployment"` and validation passes.
+- [x] 2.3 Add `subcategory: "Local Development"` to `ddev/ddev`, `ministackorg/ministack`, `kool-dev/kool`. Verify: the three records carry `subcategory: "Local Development"` and validation passes.
+- [x] 2.4 Add `subcategory: "Web Server"` to `caddyserver/caddy` and `nginx/nginx`, reusing the existing subcategory. Verify: `grep -l 'subcategory: "Web Server"' tools/*.md | wc -l` returns 2.
+- [x] 2.5 Add the remaining single-record subcategories: `Process Manager` (`Unitech/pm2`), `Container Runtime` (`libracoder/kiri`), `Tunnel` (`andydunstall/piko`), `Cloud` (`fujiwara/awslim`, reusing the existing name), `Application` (`galette/docker`). Verify: `python3 scripts/build_readme.py --validate` exits 0 and no `DevOps` record lacks a subcategory (33/33 done).
+- [x] 2.6 Validate and commit the `DevOps` group, then push. Verify: after the workflow run, `README.md` shows the new `DevOps` subcategory headings.
 
-## 3. Utils (20 records)
+## 3. Utils (35 records)
 
-- [ ] 3.1 Add `subcategory: "Diagram"` to `excalidraw/excalidraw` and `xyflow/xyflow`. Verify: both records carry the subcategory and validation passes.
-- [ ] 3.2 Add `subcategory: "Presentation"` to `hakimel/reveal.js`, `slidevjs/slidev`, `gitbrent/PptxGenJS`, `typst/typst`. Verify: `grep -l 'subcategory: "Presentation"' tools/*.md | wc -l` returns 4.
-- [ ] 3.3 Add `subcategory: "Date/Time"` to `iamkun/dayjs` and `moment/moment`. Verify: both records carry the subcategory and validation passes.
-- [ ] 3.4 Add `subcategory: "Animation"` to `juliangarnier/anime` and `mrdoob/three.js`. Verify: both records carry the subcategory and validation passes.
-- [ ] 3.5 Add `subcategory: "Development Tools"` to `ohmyzsh/ohmyzsh`, `storybookjs/storybook`, `n8n-io/n8n`. Verify: `grep -l 'subcategory: "Development Tools"' tools/*.md | wc -l` returns 3.
-- [ ] 3.6 Add the remaining records: `Video` (`remotion-dev/remotion`, existing), `API Client` (`mailtrap/mailtrap-nodejs`, existing), `Project Management` (`igorsyrbu/openboard`, existing), `Network Tools` (`SinaXhpm/Echoes`), `Badges` (`badges/shields`), `Design` (`laurent512/opencalque`), `Resources` (`ripienaar/free-for-dev`). Verify: no `Utils` record lacks a subcategory.
-- [ ] 3.7 Rename `subcategory: "Scaping/Crawling"` to `subcategory: "Scraping/Crawling"` on `d4vinci-scrapling.md`. Verify: `grep -rn 'Scaping' tools/` returns nothing.
-- [ ] 3.8 Validate and commit the `Utils` group, then push. Verify: after the workflow run, `README.md` shows the new `Utils` subcategory headings and no `Scaping` typo.
+- [x] 3.1 Add `subcategory: "Diagram"` to `excalidraw/excalidraw`, `xyflow/xyflow`, and `laurent512/opencalque`. Verify: all three records carry the subcategory and validation passes.
+- [x] 3.2 Add `subcategory: "Presentation"` to `hakimel/reveal.js`, `slidevjs/slidev`, `gitbrent/PptxGenJS`, `typst/typst`. Verify: `grep -l 'subcategory: "Presentation"' tools/*.md | wc -l` returns 4.
+- [x] 3.3 Add `subcategory: "Date/Time"` to `iamkun/dayjs` and `moment/moment`. Verify: both records carry the subcategory and validation passes.
+- [x] 3.4 Add `subcategory: "Animation"` to `juliangarnier/anime` and `mrdoob/three.js`. Verify: both records carry the subcategory and validation passes.
+- [x] 3.5 Add `subcategory: "Development Tools"` to `ohmyzsh/ohmyzsh`, `storybookjs/storybook`, `n8n-io/n8n`. Verify: `grep -l 'subcategory: "Development Tools"' tools/*.md | wc -l` returns 3.
+- [x] 3.6 Add the remaining records: `Video` (`remotion-dev/remotion`, existing), `API Client` (`mailtrap/mailtrap-nodejs`, existing), `Project Management` (`igorsyrbu/openboard`, existing), `Network Tools` (`SinaXhpm/Echoes`), `Badges` (`badges/shields`), `Resources` (`ripienaar/free-for-dev`). Verify: no `Utils` record lacks a subcategory (35/35 done).
+- [x] 3.7 Rename `subcategory: "Scaping/Crawling"` to `subcategory: "Scraping/Crawling"` on `d4vinci-scrapling.md`. Verify: `grep -rn 'Scaping' tools/` returns nothing.
+- [x] 3.8 Validate and commit the `Utils` group, then push. Verify: after the workflow run, `README.md` shows the new `Utils` subcategory headings and no `Scaping` typo.
 
 ## 4. Backend (14 records)
 
