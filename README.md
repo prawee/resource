@@ -40,19 +40,19 @@ xychart-beta horizontal
 
 #### Coding
 
-- [Orca](https://github.com/stablyai/orca) — ![Latest tag](https://img.shields.io/github/v/tag/stablyai/orca) ![Latest release](https://img.shields.io/github/v/release/stablyai/orca) ⭐ 228,097 — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. — License: MIT
-- [Spec Kit](https://github.com/github/spec-kit) — ![Latest tag](https://img.shields.io/github/v/tag/github/spec-kit) ![Latest release](https://img.shields.io/github/v/release/github/spec-kit) ⭐ 157,759 — Toolkit to help you get started with SDD — License: MIT
-- [t3code](https://github.com/pingdotgg/t3code) — ![Latest tag](https://img.shields.io/github/v/tag/pingdotgg/t3code) ![Latest release](https://img.shields.io/github/v/release/pingdotgg/t3code) ⭐ 119,352 — The best way to control Claude Code, Codex and more from any computer or phone — License: MIT
+- [Orca](https://github.com/stablyai/orca) — ![Latest tag](https://img.shields.io/github/v/tag/stablyai/orca) ![Latest release](https://img.shields.io/github/v/release/stablyai/orca) ⭐ 228,102 — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. — License: MIT
+- [Spec Kit](https://github.com/github/spec-kit) — ![Latest tag](https://img.shields.io/github/v/tag/github/spec-kit) ![Latest release](https://img.shields.io/github/v/release/github/spec-kit) ⭐ 157,760 — Toolkit to help you get started with SDD — License: MIT
+- [t3code](https://github.com/pingdotgg/t3code) — ![Latest tag](https://img.shields.io/github/v/tag/pingdotgg/t3code) ![Latest release](https://img.shields.io/github/v/release/pingdotgg/t3code) ⭐ 119,354 — The best way to control Claude Code, Codex and more from any computer or phone — License: MIT
 - [OpenSpec](https://github.com/Fission-AI/OpenSpec) — ![Latest tag](https://img.shields.io/github/v/tag/Fission-AI/OpenSpec) ![Latest release](https://img.shields.io/github/v/release/Fission-AI/OpenSpec) ⭐ 78,138 — Spec-driven development (SDD) — License: MIT
 - [Cline](https://github.com/cline/cline) — ![Latest tag](https://img.shields.io/github/v/tag/cline/cline) ![Latest release](https://img.shields.io/github/v/release/cline/cline) ⭐ 72,473 — Autonomous coding agent as an SDK, IDE extension, or CLI assistant — License: Apache-2.0
 - [BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) — ![Latest tag](https://img.shields.io/github/v/tag/bmad-code-org/BMAD-METHOD) ![Latest release](https://img.shields.io/github/v/release/bmad-code-org/BMAD-METHOD) ⭐ 57,585 — Breakthrough Method for Agile AI-Driven Development — License: MIT
 - [Aider](https://github.com/Aider-AI/aider) — ![Latest tag](https://img.shields.io/github/v/tag/Aider-AI/aider) ![Latest release](https://img.shields.io/github/v/release/Aider-AI/aider) ⭐ 50,660 — AI pair programming in your terminal — License: Apache-2.0
-- [Paseo](https://github.com/getpaseo/paseo) — ![Latest tag](https://img.shields.io/github/v/tag/getpaseo/paseo) ![Latest release](https://img.shields.io/github/v/release/getpaseo/paseo) ⭐ 29,499 — Orchestrate multiple coding agents — License: Apache-2.0
+- [Paseo](https://github.com/getpaseo/paseo) — ![Latest tag](https://img.shields.io/github/v/tag/getpaseo/paseo) ![Latest release](https://img.shields.io/github/v/release/getpaseo/paseo) ⭐ 29,500 — Orchestrate multiple coding agents — License: Apache-2.0
 - [Theia](https://github.com/eclipse-theia/theia) — ![Latest tag](https://img.shields.io/github/v/tag/eclipse-theia/theia) ![Latest release](https://img.shields.io/github/v/release/eclipse-theia/theia) ⭐ 21,864 — Cloud and desktop IDE framework for building TypeScript-based code editing tools, extensions, and developer platforms — License: EPL-2.0
 - [Paradev](https://github.com/ParadevAI/Paradev) — ![Latest tag](https://img.shields.io/github/v/tag/ParadevAI/Paradev) ![Latest release](https://img.shields.io/github/v/release/ParadevAI/Paradev) ⭐ 17,787 — Paradev is an open-source Codex App and Conductor alternative. Orchestrate an army coding agents in parallel with your own subscriptions. — License: MIT
 - [freebuff](https://github.com/CodebuffAI/freebuff) — ![Latest tag](https://img.shields.io/github/v/tag/CodebuffAI/freebuff) ![Latest release](https://img.shields.io/github/v/release/CodebuffAI/freebuff) ⭐ 15,293 — Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers. — License: Apache-2.0
 - [OpenChamber](https://github.com/openchamber/openchamber) — ![Latest tag](https://img.shields.io/github/v/tag/openchamber/openchamber) ![Latest release](https://img.shields.io/github/v/release/openchamber/openchamber) ⭐ 14,189 — Open-source workspace for AI coding agents. Work with one agent or coordinate dozens. Choose your models, run on your own machines and pick up where you left off from any device. — License: MIT
-- [OpenGSD](https://github.com/open-gsd/gsd-core) — ![Latest tag](https://img.shields.io/github/v/tag/open-gsd/gsd-core) ![Latest release](https://img.shields.io/github/v/release/open-gsd/gsd-core) ⭐ 12,758 — Git. Ship. Done (SDD) — License: MIT
+- [OpenGSD](https://github.com/open-gsd/gsd-core) — ![Latest tag](https://img.shields.io/github/v/tag/open-gsd/gsd-core) ![Latest release](https://img.shields.io/github/v/release/open-gsd/gsd-core) ⭐ 12,759 — Git. Ship. Done (SDD) — License: MIT
 - [Floorplan](https://github.com/haydenschmitty/floorplan) — ![Latest tag](https://img.shields.io/github/v/tag/haydenschmitty/floorplan) ![Latest release](https://img.shields.io/github/v/release/haydenschmitty/floorplan) ⭐ 8,795 — Interactive, plain-English maps of your codebase drawn by Claude or Codex to show how your app fits together — License: MIT
 - [Kiro](https://github.com/kirodotdev/Kiro) — ![Latest tag](https://img.shields.io/github/v/tag/kirodotdev/Kiro) ![Latest release](https://img.shields.io/github/v/release/kirodotdev/Kiro) ⭐ 4,584 — Kiro is an agentic IDE — License: Other
 - [Gortex](https://github.com/zzet/gortex) — ![Latest tag](https://img.shields.io/github/v/tag/zzet/gortex) ![Latest release](https://img.shields.io/github/v/release/zzet/gortex) ⭐ 3,108 — High-performance code-intelligence engine for AI agents and IDEs, supporting 257 languages and multi repositories, based on a graph with access via CLI, MCP Server and API, cutting token usage up to 50x — License: Apache-2.0
@@ -103,7 +103,7 @@ xychart-beta horizontal
 
 #### Harness
 
-- [Deepseek Harness](https://github.com/deepseek-ai/deepseek-harness) — ![Latest tag](https://img.shields.io/github/v/tag/deepseek-ai/deepseek-harness) ![Latest release](https://img.shields.io/github/v/release/deepseek-ai/deepseek-harness) ⭐ 303,344 — Everything is a Plugin — License: MIT
+- [Deepseek Harness](https://github.com/deepseek-ai/deepseek-harness) — ![Latest tag](https://img.shields.io/github/v/tag/deepseek-ai/deepseek-harness) ![Latest release](https://img.shields.io/github/v/release/deepseek-ai/deepseek-harness) ⭐ 303,345 — Everything is a Plugin — License: MIT
 - [Opencode](https://github.com/anomalyco/opencode) — ![Latest tag](https://img.shields.io/github/v/tag/anomalyco/opencode) ![Latest release](https://img.shields.io/github/v/release/anomalyco/opencode) ⭐ 238,298 — The open source coding agent — License: MIT
 - [ZCode](https://github.com/zai-org/ZCode) — ![Latest tag](https://img.shields.io/github/v/tag/zai-org/ZCode) ![Latest release](https://img.shields.io/github/v/release/zai-org/ZCode) ⭐ 9,344 — AI coding workspace with desktop, web, and terminal agent interfaces — License: Apache-2.0
 - [Oh My Hermes](https://github.com/rlaope/oh-my-hermes) — ![Latest tag](https://img.shields.io/github/v/tag/rlaope/oh-my-hermes) ![Latest release](https://img.shields.io/github/v/release/rlaope/oh-my-hermes) ⭐ 6,983 — Operating layer for Hermes Agent that runs parallel AI coworkers, each with its own skill and model — License: MIT
@@ -113,20 +113,20 @@ xychart-beta horizontal
 
 #### Personal AI Assistant
 
-- [OpenClaw](https://github.com/openclaw/openclaw) — ![Latest tag](https://img.shields.io/github/v/tag/openclaw/openclaw) ![Latest release](https://img.shields.io/github/v/release/openclaw/openclaw) ⭐ 397,198 — The AI that really does things. Any OS. Any Platform. The lobster way. — License: MIT
+- [OpenClaw](https://github.com/openclaw/openclaw) — ![Latest tag](https://img.shields.io/github/v/tag/openclaw/openclaw) ![Latest release](https://img.shields.io/github/v/release/openclaw/openclaw) ⭐ 397,200 — The AI that really does things. Any OS. Any Platform. The lobster way. — License: MIT
 - [Nanobot](https://github.com/HKUDS/nanobot) — ![Latest tag](https://img.shields.io/github/v/tag/HKUDS/nanobot) ![Latest release](https://img.shields.io/github/v/release/HKUDS/nanobot) ⭐ 51,150 — Your lightweight open-source personal agent. — License: MIT
-- [Freefall](https://github.com/walidboulanouar/freefall) — ![Latest tag](https://img.shields.io/github/v/tag/walidboulanouar/freefall) ![Latest release](https://img.shields.io/github/v/release/walidboulanouar/freefall) ⭐ 48,215 — Open-source voice and screen agent for macOS that controls the desktop by voice and works with any model — License: MIT
+- [Freefall](https://github.com/walidboulanouar/freefall) — ![Latest tag](https://img.shields.io/github/v/tag/walidboulanouar/freefall) ![Latest release](https://img.shields.io/github/v/release/walidboulanouar/freefall) ⭐ 48,216 — Open-source voice and screen agent for macOS that controls the desktop by voice and works with any model — License: MIT
 - [Onyx](https://github.com/onyx-dot-app/onyx) — ![Latest tag](https://img.shields.io/github/v/tag/onyx-dot-app/onyx) ![Latest release](https://img.shields.io/github/v/release/onyx-dot-app/onyx) ⭐ 33,978 — Self-hosted AI platform for chat and enterprise search with RAG, connectors, and support for every LLM — License: MIT
 - [Rakazo](https://github.com/elie222/rakazo) — ![Latest tag](https://img.shields.io/github/v/tag/elie222/rakazo) ![Latest release](https://img.shields.io/github/v/release/elie222/rakazo) ⭐ 12,920 — Open-source, self-hosted persistent AI teammates with memory, routines, sandboxes, computer and browser use, and MCP integrations — License: Apache-2.0
-- [Opensky](https://github.com/saadkamal/opensky) — ![Latest tag](https://img.shields.io/github/v/tag/saadkamal/opensky) ![Latest release](https://img.shields.io/github/v/release/saadkamal/opensky) ⭐ 10,111 — Open-source AI desktop agent for macOS, Windows and Linux that controls the desktop by voice or text, with ChatGPT, Gemini Live or offline Ollama and Whisper — License: MIT
+- [Opensky](https://github.com/saadkamal/opensky) — ![Latest tag](https://img.shields.io/github/v/tag/saadkamal/opensky) ![Latest release](https://img.shields.io/github/v/release/saadkamal/opensky) ⭐ 10,112 — Open-source AI desktop agent for macOS, Windows and Linux that controls the desktop by voice or text, with ChatGPT, Gemini Live or offline Ollama and Whisper — License: MIT
 
 #### Skill
 
-- [REA: Reverse Engineer Anything](https://github.com/morluto/rea) — ![Latest tag](https://img.shields.io/github/v/tag/morluto/rea) ![Latest release](https://img.shields.io/github/v/release/morluto/rea) ⭐ 518,223 — Agent skill and MCP server that lets a coding agent reverse engineer apps, games, and binaries locally with evidence — License: MIT
+- [REA: Reverse Engineer Anything](https://github.com/morluto/rea) — ![Latest tag](https://img.shields.io/github/v/tag/morluto/rea) ![Latest release](https://img.shields.io/github/v/release/morluto/rea) ⭐ 518,226 — Agent skill and MCP server that lets a coding agent reverse engineer apps, games, and binaries locally with evidence — License: MIT
 - [Ponytail](https://github.com/DietrichGebert/ponytail) — ![Latest tag](https://img.shields.io/github/v/tag/DietrichGebert/ponytail) ![Latest release](https://img.shields.io/github/v/release/DietrichGebert/ponytail) ⭐ 223,162 — Agent skill that makes coding agents write less code, favoring the simplest solution that works — License: MIT
 - [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — ![Latest tag](https://img.shields.io/github/v/tag/nextlevelbuilder/ui-ux-pro-max-skill) ![Latest release](https://img.shields.io/github/v/release/nextlevelbuilder/ui-ux-pro-max-skill) ⭐ 177,262 — AI skill that supplies design intelligence, searchable UI styles, and reasoning rules for building professional UI/UX — License: MIT
-- [Impeccable](https://github.com/pbakaus/impeccable) — ![Latest tag](https://img.shields.io/github/v/tag/pbakaus/impeccable) ![Latest release](https://img.shields.io/github/v/release/pbakaus/impeccable) ⭐ 134,606 — Design skill set for coding agents that removes AI slop, critiques and audits interfaces, and polishes what ships — License: Apache-2.0
-- [last30days](https://github.com/mvanhorn/last30days-skill) — ![Latest tag](https://img.shields.io/github/v/tag/mvanhorn/last30days-skill) ![Latest release](https://img.shields.io/github/v/release/mvanhorn/last30days-skill) ⭐ 89,163 — Agent skill that researches any topic across Reddit, X, YouTube, TikTok, Hacker News, and 15+ social sources — License: MIT
+- [Impeccable](https://github.com/pbakaus/impeccable) — ![Latest tag](https://img.shields.io/github/v/tag/pbakaus/impeccable) ![Latest release](https://img.shields.io/github/v/release/pbakaus/impeccable) ⭐ 134,607 — Design skill set for coding agents that removes AI slop, critiques and audits interfaces, and polishes what ships — License: Apache-2.0
+- [last30days](https://github.com/mvanhorn/last30days-skill) — ![Latest tag](https://img.shields.io/github/v/tag/mvanhorn/last30days-skill) ![Latest release](https://img.shields.io/github/v/release/mvanhorn/last30days-skill) ⭐ 89,164 — Agent skill that researches any topic across Reddit, X, YouTube, TikTok, Hacker News, and 15+ social sources — License: MIT
 - [Humanizer](https://github.com/blader/humanizer) — ![Latest tag](https://img.shields.io/github/v/tag/blader/humanizer) ![Latest release](https://img.shields.io/github/v/release/blader/humanizer) ⭐ 86,278 — A skill that removes signs of AI-generated writing from text, making it read more natural and human — License: MIT
 - [Diagram Design](https://github.com/cathrynlavery/diagram-design) — ![Latest tag](https://img.shields.io/github/v/tag/cathrynlavery/diagram-design) ![Latest release](https://img.shields.io/github/v/release/cathrynlavery/diagram-design) ⭐ 84,978 — Agent skill for editorial diagram design across 52 diagram types, outputting self-contained HTML and SVG — License: MIT
 - [Hallmark](https://github.com/Nutlope/hallmark) — ![Latest tag](https://img.shields.io/github/v/tag/Nutlope/hallmark) ![Latest release](https://img.shields.io/github/v/release/Nutlope/hallmark) ⭐ 74,004 — Anti-AI-slop design skill for Claude Code, Cursor, and Codex — License: MIT
@@ -270,7 +270,7 @@ xychart-beta horizontal
 
 #### Container Runtime
 
-- [Kiri](https://github.com/libracoder/kiri) — ![Latest tag](https://img.shields.io/github/v/tag/libracoder/kiri) ![Latest release](https://img.shields.io/github/v/release/libracoder/kiri) ⭐ 19,930 — A lightweight, cross-platform Docker-compatible container runtime. — License: Apache-2.0
+- [Kiri](https://github.com/libracoder/kiri) — ![Latest tag](https://img.shields.io/github/v/tag/libracoder/kiri) ![Latest release](https://img.shields.io/github/v/release/libracoder/kiri) ⭐ 19,931 — A lightweight, cross-platform Docker-compatible container runtime. — License: Apache-2.0
 
 #### Deployment
 
@@ -358,7 +358,7 @@ xychart-beta horizontal
 - [Vue](https://github.com/vuejs/vue) — ![Latest tag](https://img.shields.io/github/v/tag/vuejs/vue) ![Latest release](https://img.shields.io/github/v/release/vuejs/vue) ⭐ 210,478 — Progressive JavaScript framework for building user interfaces (Vue 2) — License: MIT
 - [Bootstrap](https://github.com/twbs/bootstrap) — ![Latest tag](https://img.shields.io/github/v/tag/twbs/bootstrap) ![Latest release](https://img.shields.io/github/v/release/twbs/bootstrap) ⭐ 175,701 — The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web. — License: MIT
 - [Next](https://github.com/vercel/next.js) — ![Latest tag](https://img.shields.io/github/v/tag/vercel/next.js) ![Latest release](https://img.shields.io/github/v/release/vercel/next.js) ⭐ 144,210 — The React Framework — License: MIT
-- [Shadcn](https://github.com/shadcn-ui/ui) — ![Latest tag](https://img.shields.io/github/v/tag/shadcn-ui/ui) ![Latest release](https://img.shields.io/github/v/release/shadcn-ui/ui) ⭐ 132,157 — Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own. — License: MIT
+- [Shadcn](https://github.com/shadcn-ui/ui) — ![Latest tag](https://img.shields.io/github/v/tag/shadcn-ui/ui) ![Latest release](https://img.shields.io/github/v/release/shadcn-ui/ui) ⭐ 132,158 — Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own. — License: MIT
 - [Ant Design](https://github.com/ant-design/ant-design) — ![Latest tag](https://img.shields.io/github/v/tag/ant-design/ant-design) ![Latest release](https://img.shields.io/github/v/release/ant-design/ant-design) ⭐ 100,860 — An enterprise-class UI design language and React UI library — License: MIT
 - [Tailwind](https://github.com/tailwindlabs/tailwindcss) — ![Latest tag](https://img.shields.io/github/v/tag/tailwindlabs/tailwindcss) ![Latest release](https://img.shields.io/github/v/release/tailwindlabs/tailwindcss) ⭐ 99,408 — A utility-first CSS framework for rapid UI development. — License: MIT
 - [Bulma](https://github.com/jgthms/bulma) — ![Latest tag](https://img.shields.io/github/v/tag/jgthms/bulma) ![Latest release](https://img.shields.io/github/v/release/jgthms/bulma) ⭐ 50,007 — Modern CSS framework based on Flexbox — License: MIT
@@ -370,7 +370,7 @@ xychart-beta horizontal
 - [Remix](https://github.com/remix-run/remix) — ![Latest tag](https://img.shields.io/github/v/tag/remix-run/remix) ![Latest release](https://img.shields.io/github/v/release/remix-run/remix) ⭐ 33,530 — The fully-stacked web framework — License: MIT
 - [Mantine](https://github.com/mantinedev/mantine) — ![Latest tag](https://img.shields.io/github/v/tag/mantinedev/mantine) ![Latest release](https://img.shields.io/github/v/release/mantinedev/mantine) ⭐ 32,161 — A fully featured React components library — License: MIT
 - [Tamagui](https://github.com/tamagui/tamagui) — ![Latest tag](https://img.shields.io/github/v/tag/tamagui/tamagui) ![Latest release](https://img.shields.io/github/v/release/tamagui/tamagui) ⭐ 14,356 — Style React fast with 100% parity on React Native, an optional UI kit, and optimizing compiler. — License: MIT
-- [OpenTUI](https://github.com/anomalyco/opentui) — ![Latest tag](https://img.shields.io/github/v/tag/anomalyco/opentui) ![Latest release](https://img.shields.io/github/v/release/anomalyco/opentui) ⭐ 14,338 — A TypeScript library for building terminal user interfaces (TUI) — License: MIT
+- [OpenTUI](https://github.com/anomalyco/opentui) — ![Latest tag](https://img.shields.io/github/v/tag/anomalyco/opentui) ![Latest release](https://img.shields.io/github/v/release/anomalyco/opentui) ⭐ 14,339 — A TypeScript library for building terminal user interfaces (TUI) — License: MIT
 - [Prime](https://github.com/primefaces/primereact) — ![Latest tag](https://img.shields.io/github/v/tag/primefaces/primereact) ![Latest release](https://img.shields.io/github/v/release/primefaces/primereact) ⭐ 8,316 — The Most Complete React UI Component Library — License: MIT
 - [VSCode Icons](https://github.com/vscode-icons/vscode-icons) — ![Latest tag](https://img.shields.io/github/v/tag/vscode-icons/vscode-icons) ![Latest release](https://img.shields.io/github/v/release/vscode-icons/vscode-icons) ⭐ 5,204 — VS Code extension that adds file and folder icon themes — License: MIT
 - [One](https://github.com/onejs/one) — ![Latest tag](https://img.shields.io/github/v/tag/onejs/one) ![Latest release](https://img.shields.io/github/v/release/onejs/one) ⭐ 4,945 — The fastest cross-platform framework: native apps and the web from one binary. — License: MIT
@@ -391,7 +391,7 @@ xychart-beta horizontal
 
 #### Core
 
-- [Flutter](https://github.com/flutter/flutter) — ![Latest tag](https://img.shields.io/github/v/tag/flutter/flutter) ![Latest release](https://img.shields.io/github/v/release/flutter/flutter) ⭐ 181,952 — Flutter makes it easy and fast to build beautiful apps for mobile and beyond — License: BSD-3-Clause
+- [Flutter](https://github.com/flutter/flutter) — ![Latest tag](https://img.shields.io/github/v/tag/flutter/flutter) ![Latest release](https://img.shields.io/github/v/release/flutter/flutter) ⭐ 181,953 — Flutter makes it easy and fast to build beautiful apps for mobile and beyond — License: BSD-3-Clause
 - [React Native](https://github.com/react/react-native) — ![Latest tag](https://img.shields.io/github/v/tag/react/react-native) ![Latest release](https://img.shields.io/github/v/release/react/react-native) ⭐ 127,269 — A framework for building native applications using React — License: MIT
 - [Expo](https://github.com/expo/expo) — ![Latest tag](https://img.shields.io/github/v/tag/expo/expo) ![Latest release](https://img.shields.io/github/v/release/expo/expo) ⭐ 54,369 — An open-source framework for making universal native apps with React. Expo runs on Android, iOS, and the web. — License: MIT
 - [Dioxus](https://github.com/DioxusLabs/dioxus) — ![Latest tag](https://img.shields.io/github/v/tag/DioxusLabs/dioxus) ![Latest release](https://img.shields.io/github/v/release/DioxusLabs/dioxus) ⭐ 40,295 — Fullstack app framework for web, desktop, and mobile. — License: Apache-2.0
@@ -413,7 +413,7 @@ xychart-beta horizontal
 
 - [Playwright](https://github.com/microsoft/playwright) — ![Latest tag](https://img.shields.io/github/v/tag/microsoft/playwright) ![Latest release](https://img.shields.io/github/v/release/microsoft/playwright) ⭐ 104,041 — Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. — License: Apache-2.0
 - [Cypress](https://github.com/cypress-io/cypress) — ![Latest tag](https://img.shields.io/github/v/tag/cypress-io/cypress) ![Latest release](https://img.shields.io/github/v/release/cypress-io/cypress) ⭐ 51,130 — Fast, easy and reliable testing for anything that runs in a browser. — License: MIT
-- [Sentry](https://github.com/getsentry/sentry) — ![Latest tag](https://img.shields.io/github/v/tag/getsentry/sentry) ![Latest release](https://img.shields.io/github/v/release/getsentry/sentry) ⭐ 46,077 — Developer-first error tracking and performance monitoring — License: Other
+- [Sentry](https://github.com/getsentry/sentry) — ![Latest tag](https://img.shields.io/github/v/tag/getsentry/sentry) ![Latest release](https://img.shields.io/github/v/release/getsentry/sentry) ⭐ 46,078 — Developer-first error tracking and performance monitoring — License: Other
 - [Jest](https://github.com/jestjs/jest) — ![Latest tag](https://img.shields.io/github/v/tag/jestjs/jest) ![Latest release](https://img.shields.io/github/v/release/jestjs/jest) ⭐ 45,462 — Delightful JavaScript Testing. — License: MIT
 - [Zod](https://github.com/colinhacks/zod) — ![Latest tag](https://img.shields.io/github/v/tag/colinhacks/zod) ![Latest release](https://img.shields.io/github/v/release/colinhacks/zod) ⭐ 44,790 — TypeScript-first schema validation with static type inference — License: MIT
 - [Polly.JS](https://github.com/Netflix/pollyjs) — ![Latest tag](https://img.shields.io/github/v/tag/Netflix/pollyjs) ![Latest release](https://img.shields.io/github/v/release/Netflix/pollyjs) ⭐ 10,249 — Record, replay, and stub HTTP interactions for deterministic JavaScript tests — License: Apache-2.0
@@ -460,7 +460,7 @@ xychart-beta horizontal
 
 #### Penetration Testing
 
-- [Decepticon](https://github.com/BitterSecurity/Decepticon) — ![Latest tag](https://img.shields.io/github/v/tag/BitterSecurity/Decepticon) ![Latest release](https://img.shields.io/github/v/release/BitterSecurity/Decepticon) ⭐ 33,026 — Autonomous AI agent for red team work that plans and runs penetration tests against targets — License: Apache-2.0
+- [Decepticon](https://github.com/BitterSecurity/Decepticon) — ![Latest tag](https://img.shields.io/github/v/tag/BitterSecurity/Decepticon) ![Latest release](https://img.shields.io/github/v/release/BitterSecurity/Decepticon) ⭐ 33,027 — Autonomous AI agent for red team work that plans and runs penetration tests against targets — License: Apache-2.0
 
 #### Secret Management
 
@@ -477,30 +477,36 @@ xychart-beta horizontal
 <details open>
 <summary>Utils (35)</summary>
 
-- [n8n](https://github.com/n8n-io/n8n) — ![Latest tag](https://img.shields.io/github/v/tag/n8n-io/n8n) ![Latest release](https://img.shields.io/github/v/release/n8n-io/n8n) ⭐ 216,138 — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. — License: Other
-- [Oh My Zsh](https://github.com/ohmyzsh/ohmyzsh) — ![Latest tag](https://img.shields.io/github/v/tag/ohmyzsh/ohmyzsh) ![Latest release](https://img.shields.io/github/v/release/ohmyzsh/ohmyzsh) ⭐ 191,872 — A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more) — License: MIT
-- [Free for Dev](https://github.com/ripienaar/free-for-dev) — ![Latest tag](https://img.shields.io/github/v/tag/ripienaar/free-for-dev) ![Latest release](https://img.shields.io/github/v/release/ripienaar/free-for-dev) ⭐ 146,766 — A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev — License: CC-BY-4.0
-- [Excalidraw](https://github.com/excalidraw/excalidraw) — ![Latest tag](https://img.shields.io/github/v/tag/excalidraw/excalidraw) ![Latest release](https://img.shields.io/github/v/release/excalidraw/excalidraw) ⭐ 138,405 — Virtual whiteboard for sketching hand-drawn like diagrams — License: MIT
+#### Animation
+
 - [Three](https://github.com/mrdoob/three.js) — ![Latest tag](https://img.shields.io/github/v/tag/mrdoob/three.js) ![Latest release](https://img.shields.io/github/v/release/mrdoob/three.js) ⭐ 123,667 — JavaScript 3D Library. — License: MIT
-- [Storybook](https://github.com/storybookjs/storybook) — ![Latest tag](https://img.shields.io/github/v/tag/storybookjs/storybook) ![Latest release](https://img.shields.io/github/v/release/storybookjs/storybook) ⭐ 92,120 — Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation — License: MIT
-- [Remotion](https://github.com/remotion-dev/remotion) — ![Latest tag](https://img.shields.io/github/v/tag/remotion-dev/remotion) ![Latest release](https://img.shields.io/github/v/release/remotion-dev/remotion) ⭐ 82,743 — Make videos programmatically with React — License: Other
 - [Anime](https://github.com/juliangarnier/anime) — ![Latest tag](https://img.shields.io/github/v/tag/juliangarnier/anime) ![Latest release](https://img.shields.io/github/v/release/juliangarnier/anime) ⭐ 76,801 — JavaScript animation engine — License: MIT
-- [Reveal](https://github.com/hakimel/reveal.js) — ![Latest tag](https://img.shields.io/github/v/tag/hakimel/reveal.js) ![Latest release](https://img.shields.io/github/v/release/hakimel/reveal.js) ⭐ 72,839 — The HTML Presentation Framework — License: MIT
-- [Typst](https://github.com/typst/typst) — ![Latest tag](https://img.shields.io/github/v/tag/typst/typst) ![Latest release](https://img.shields.io/github/v/release/typst/typst) ⭐ 58,204 — A markup-based typesetting system that is powerful and easy to learn. — License: Apache-2.0
-- [Slidev](https://github.com/slidevjs/slidev) — ![Latest tag](https://img.shields.io/github/v/tag/slidevjs/slidev) ![Latest release](https://img.shields.io/github/v/release/slidevjs/slidev) ⭐ 50,016 — Presentation Slides for Developers — License: MIT
-- [Dayjs](https://github.com/iamkun/dayjs) — ![Latest tag](https://img.shields.io/github/v/tag/iamkun/dayjs) ![Latest release](https://img.shields.io/github/v/release/iamkun/dayjs) ⭐ 48,609 — ⏰ Day.js 2kB immutable date-time library alternative to Moment.js with the same modern API — License: MIT
-- [Moment](https://github.com/moment/moment) — ![Latest tag](https://img.shields.io/github/v/tag/moment/moment) ![Latest release](https://img.shields.io/github/v/release/moment/moment) ⭐ 47,842 — Parse, validate, manipulate, and display dates in JavaScript — License: MIT
-- [React Flow](https://github.com/xyflow/xyflow) — ![Latest tag](https://img.shields.io/github/v/tag/xyflow/xyflow) ![Latest release](https://img.shields.io/github/v/release/xyflow/xyflow) ⭐ 39,565 — React Flow | Svelte Flow | Vue Flow - Powerful open source libraries for building node-based UIs with React ( Svelte ( and Vue ( Ready out-of-the-box and infinitely customizable. — License: MIT
-- [Shields](https://github.com/badges/shields) — ![Latest tag](https://img.shields.io/github/v/tag/badges/shields) ![Latest release](https://img.shields.io/github/v/release/badges/shields) ⭐ 27,560 — Concise, consistent, and legible badges in SVG and raster format — License: Apache-2.0
-- [PptxGenJS](https://github.com/gitbrent/PptxGenJS) — ![Latest tag](https://img.shields.io/github/v/tag/gitbrent/PptxGenJS) ![Latest release](https://img.shields.io/github/v/release/gitbrent/PptxGenJS) ⭐ 6,528 — Build PowerPoint presentations with JavaScript. Works with Node, React, web browsers, and more. — License: MIT
-- [OpenBoard](https://github.com/igorsyrbu/openboard) — ![Latest tag](https://img.shields.io/github/v/tag/igorsyrbu/openboard) ![Latest release](https://img.shields.io/github/v/release/igorsyrbu/openboard) ⭐ 2,215 — A modern local-first project manager for Mac, Windows, and Linux, with a CLI and MCP server for AI agents. — License: MIT
-- [OpenCalque](https://github.com/laurent512/opencalque) — ![Latest tag](https://img.shields.io/github/v/tag/laurent512/opencalque) ![Latest release](https://img.shields.io/github/v/release/laurent512/opencalque) ⭐ 213 — Open-source 2D architectural editor with a Figma-like interface, a local CLI, and workflows for humans and AI agents — License: MIT
-- [MailTrap](https://github.com/mailtrap/mailtrap-nodejs) — ![Latest tag](https://img.shields.io/github/v/tag/mailtrap/mailtrap-nodejs) ![Latest release](https://img.shields.io/github/v/release/mailtrap/mailtrap-nodejs) ⭐ 122 — Official mailtrap.io Node.js client — License: MIT
-- [Echoes](https://github.com/SinaXhpm/Echoes) — ![Latest tag](https://img.shields.io/github/v/tag/SinaXhpm/Echoes) ![Latest release](https://img.shields.io/github/v/release/SinaXhpm/Echoes) ⭐ 64 — Free, open-source network tools for iPhone, iPad, Mac, Windows, Linux and Android: ping, traceroute, speed test, port scanner, SSH, DNS/WHOIS, cURL, SSL checker, uptime monitor and Wi-Fi file sharing — License: MIT
 
 #### API Client
 
 - [Blitz](https://github.com/h3ma209/Blitz) — ![Latest tag](https://img.shields.io/github/v/tag/h3ma209/Blitz) ![Latest release](https://img.shields.io/github/v/release/h3ma209/Blitz) ⭐ 235 — Lightweight, local-first Postman alternative written in Rust, supporting REST, GraphQL, gRPC, and WebSocket — License: MIT
+- [MailTrap](https://github.com/mailtrap/mailtrap-nodejs) — ![Latest tag](https://img.shields.io/github/v/tag/mailtrap/mailtrap-nodejs) ![Latest release](https://img.shields.io/github/v/release/mailtrap/mailtrap-nodejs) ⭐ 122 — Official mailtrap.io Node.js client — License: MIT
+
+#### Badges
+
+- [Shields](https://github.com/badges/shields) — ![Latest tag](https://img.shields.io/github/v/tag/badges/shields) ![Latest release](https://img.shields.io/github/v/release/badges/shields) ⭐ 27,560 — Concise, consistent, and legible badges in SVG and raster format — License: Apache-2.0
+
+#### Date/Time
+
+- [Dayjs](https://github.com/iamkun/dayjs) — ![Latest tag](https://img.shields.io/github/v/tag/iamkun/dayjs) ![Latest release](https://img.shields.io/github/v/release/iamkun/dayjs) ⭐ 48,609 — ⏰ Day.js 2kB immutable date-time library alternative to Moment.js with the same modern API — License: MIT
+- [Moment](https://github.com/moment/moment) — ![Latest tag](https://img.shields.io/github/v/tag/moment/moment) ![Latest release](https://img.shields.io/github/v/release/moment/moment) ⭐ 47,842 — Parse, validate, manipulate, and display dates in JavaScript — License: MIT
+
+#### Development Tools
+
+- [n8n](https://github.com/n8n-io/n8n) — ![Latest tag](https://img.shields.io/github/v/tag/n8n-io/n8n) ![Latest release](https://img.shields.io/github/v/release/n8n-io/n8n) ⭐ 216,138 — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. — License: Other
+- [Oh My Zsh](https://github.com/ohmyzsh/ohmyzsh) — ![Latest tag](https://img.shields.io/github/v/tag/ohmyzsh/ohmyzsh) ![Latest release](https://img.shields.io/github/v/release/ohmyzsh/ohmyzsh) ⭐ 191,872 — A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more) — License: MIT
+- [Storybook](https://github.com/storybookjs/storybook) — ![Latest tag](https://img.shields.io/github/v/tag/storybookjs/storybook) ![Latest release](https://img.shields.io/github/v/release/storybookjs/storybook) ⭐ 92,120 — Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation — License: MIT
+
+#### Diagram
+
+- [Excalidraw](https://github.com/excalidraw/excalidraw) — ![Latest tag](https://img.shields.io/github/v/tag/excalidraw/excalidraw) ![Latest release](https://img.shields.io/github/v/release/excalidraw/excalidraw) ⭐ 138,405 — Virtual whiteboard for sketching hand-drawn like diagrams — License: MIT
+- [React Flow](https://github.com/xyflow/xyflow) — ![Latest tag](https://img.shields.io/github/v/tag/xyflow/xyflow) ![Latest release](https://img.shields.io/github/v/release/xyflow/xyflow) ⭐ 39,565 — React Flow | Svelte Flow | Vue Flow - Powerful open source libraries for building node-based UIs with React ( Svelte ( and Vue ( Ready out-of-the-box and infinitely customizable. — License: MIT
+- [OpenCalque](https://github.com/laurent512/opencalque) — ![Latest tag](https://img.shields.io/github/v/tag/laurent512/opencalque) ![Latest release](https://img.shields.io/github/v/release/laurent512/opencalque) ⭐ 213 — Open-source 2D architectural editor with a Figma-like interface, a local CLI, and workflows for humans and AI agents — License: MIT
 
 #### Encoding
 
@@ -513,17 +519,33 @@ xychart-beta horizontal
 - [Rendiv](https://github.com/thecodacus/rendiv) — ![Latest tag](https://img.shields.io/github/v/tag/thecodacus/rendiv) ![Latest release](https://img.shields.io/github/v/release/thecodacus/rendiv) ⭐ 172 — Editor built for AI #typescript — License: Apache-2.0
 - [VOS](https://github.com/vosjs/vos) — ![Latest tag](https://img.shields.io/github/v/tag/vosjs/vos) ![Latest release](https://img.shields.io/github/v/release/vosjs/vos) ⭐ 10 — Programmatic video engine — License: MIT
 
+#### Network Tools
+
+- [Echoes](https://github.com/SinaXhpm/Echoes) — ![Latest tag](https://img.shields.io/github/v/tag/SinaXhpm/Echoes) ![Latest release](https://img.shields.io/github/v/release/SinaXhpm/Echoes) ⭐ 64 — Free, open-source network tools for iPhone, iPad, Mac, Windows, Linux and Android: ping, traceroute, speed test, port scanner, SSH, DNS/WHOIS, cURL, SSL checker, uptime monitor and Wi-Fi file sharing — License: MIT
+
 #### Point of Sale
 
 - [FloCafe](https://github.com/FreeOpenSourcePOS/FloCafe) — ![Latest tag](https://img.shields.io/github/v/tag/FreeOpenSourcePOS/FloCafe) ![Latest release](https://img.shields.io/github/v/release/FreeOpenSourcePOS/FloCafe) ⭐ 267 — Free, open-source, offline-first Point of Sale for cafes, restaurants, and food businesses — License: MIT
 
+#### Presentation
+
+- [Reveal](https://github.com/hakimel/reveal.js) — ![Latest tag](https://img.shields.io/github/v/tag/hakimel/reveal.js) ![Latest release](https://img.shields.io/github/v/release/hakimel/reveal.js) ⭐ 72,839 — The HTML Presentation Framework — License: MIT
+- [Typst](https://github.com/typst/typst) — ![Latest tag](https://img.shields.io/github/v/tag/typst/typst) ![Latest release](https://img.shields.io/github/v/release/typst/typst) ⭐ 58,204 — A markup-based typesetting system that is powerful and easy to learn. — License: Apache-2.0
+- [Slidev](https://github.com/slidevjs/slidev) — ![Latest tag](https://img.shields.io/github/v/tag/slidevjs/slidev) ![Latest release](https://img.shields.io/github/v/release/slidevjs/slidev) ⭐ 50,016 — Presentation Slides for Developers — License: MIT
+- [PptxGenJS](https://github.com/gitbrent/PptxGenJS) — ![Latest tag](https://img.shields.io/github/v/tag/gitbrent/PptxGenJS) ![Latest release](https://img.shields.io/github/v/release/gitbrent/PptxGenJS) ⭐ 6,528 — Build PowerPoint presentations with JavaScript. Works with Node, React, web browsers, and more. — License: MIT
+
 #### Project Management
 
 - [Itsaplan](https://github.com/croffasia/itsaplan) — ![Latest tag](https://img.shields.io/github/v/tag/croffasia/itsaplan) ![Latest release](https://img.shields.io/github/v/release/croffasia/itsaplan) ⭐ 3,558 — Open-source, self-hosted alternative to Linear and Plane for project management and issue tracking, where teams and AI agents plan and ship products together — License: AGPL-3.0
+- [OpenBoard](https://github.com/igorsyrbu/openboard) — ![Latest tag](https://img.shields.io/github/v/tag/igorsyrbu/openboard) ![Latest release](https://img.shields.io/github/v/release/igorsyrbu/openboard) ⭐ 2,216 — A modern local-first project manager for Mac, Windows, and Linux, with a CLI and MCP server for AI agents. — License: MIT
 - [Timeful](https://github.com/schej-it/timeful) — ![Latest tag](https://img.shields.io/github/v/tag/schej-it/timeful) ![Latest release](https://img.shields.io/github/v/release/schej-it/timeful) ⭐ 1,843 — Self-hosted scheduling platform for finding the best meeting time across groups and calendars — License: AGPL-3.0
 - [Tuff](https://github.com/usetuff/tuff) — ![Latest tag](https://img.shields.io/github/v/tag/usetuff/tuff) ![Latest release](https://img.shields.io/github/v/release/usetuff/tuff) ⭐ 443 — Self-hosted alternative to Linear and ClickUp with tasks, docs and chat for teams and AI agents — License: AGPL-3.0
 
-#### Scaping/Crawling
+#### Resources
+
+- [Free for Dev](https://github.com/ripienaar/free-for-dev) — ![Latest tag](https://img.shields.io/github/v/tag/ripienaar/free-for-dev) ![Latest release](https://img.shields.io/github/v/release/ripienaar/free-for-dev) ⭐ 146,766 — A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev — License: CC-BY-4.0
+
+#### Scraping/Crawling
 
 - [Scrapling](https://github.com/D4Vinci/Scrapling) — ![Latest tag](https://img.shields.io/github/v/tag/D4Vinci/Scrapling) ![Latest release](https://img.shields.io/github/v/release/D4Vinci/Scrapling) ⭐ 111,220 — Python web scraping and crawling framework with stealth fetching, adaptive element tracking, and an MCP server — License: BSD-3-Clause
 
@@ -533,7 +555,8 @@ xychart-beta horizontal
 
 #### Video
 
-- [Hyperframes](https://github.com/heygen-com/hyperframes) — ![Latest tag](https://img.shields.io/github/v/tag/heygen-com/hyperframes) ![Latest release](https://img.shields.io/github/v/release/heygen-com/hyperframes) ⭐ 117,557 — Open-source AI video editor and HTML-to-video rendering framework — License: Apache-2.0
+- [Hyperframes](https://github.com/heygen-com/hyperframes) — ![Latest tag](https://img.shields.io/github/v/tag/heygen-com/hyperframes) ![Latest release](https://img.shields.io/github/v/release/heygen-com/hyperframes) ⭐ 117,558 — Open-source AI video editor and HTML-to-video rendering framework — License: Apache-2.0
+- [Remotion](https://github.com/remotion-dev/remotion) — ![Latest tag](https://img.shields.io/github/v/tag/remotion-dev/remotion) ![Latest release](https://img.shields.io/github/v/release/remotion-dev/remotion) ⭐ 82,743 — Make videos programmatically with React — License: Other
 - [VideoRC](https://github.com/TheOrcDev/videorc) — ![Latest tag](https://img.shields.io/github/v/tag/TheOrcDev/videorc) ![Latest release](https://img.shields.io/github/v/release/TheOrcDev/videorc) ⭐ 583 — Open-source multistream studio and screen recorder for Mac: go live on 6+ platforms free, record in 4K, publish with AI. — License: AGPL-3.0
 
 #### Visual
