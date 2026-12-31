@@ -2,9 +2,9 @@
 
 ## 1. Document (8 records)
 
-- [ ] 1.1 Add `subcategory: "Static Site Generator"` to the 5 generator records: `docsifyjs/docsify`, `meta/docusaurus`, `mkdocs/mkdocs`, `rust-lang/mdBook`, `zensical/zensical`. Verify: `grep -l 'subcategory: "Static Site Generator"' tools/*.md | wc -l` returns 5.
-- [ ] 1.2 Add `subcategory: "Documentation Platform"` to the 3 platform records: `GitbookIO/gitbook`, `outline/outline`, `siyuan-note/siyuan`. Verify: `grep -l 'subcategory: "Documentation Platform"' tools/*.md | wc -l` returns 3.
-- [ ] 1.3 Validate and commit the `Document` group, then push. Verify: `python3 scripts/build_readme.py --validate` exits 0, and after the `update-readme.yml` run `README.md` shows both new `Document` subcategory headings.
+- [x] 1.1 Add `subcategory: "Static Site Generator"` to the 5 generator records: `docsifyjs/docsify` (`tools/docsifyjs-docsify.md`), `meta/docusaurus`, `mkdocs/mkdocs`, `rust-lang/mdBook`, `zensical/zensical`. Verify: `grep -l 'subcategory: "Static Site Generator"' tools/*.md | wc -l` returns 5.
+- [x] 1.2 Add `subcategory: "Documentation Platform"` to the 3 platform records: `GitbookIO/gitbook`, `outline/outline`, `siyuan-note/siyuan`. Verify: `grep -l 'subcategory: "Documentation Platform"' tools/*.md | wc -l` returns 3.
+- [x] 1.3 Validate and commit the `Document` group, then push. Verify: `python3 scripts/build_readme.py --validate` exits 0, and after the `update-readme.yml` run `README.md` shows both new `Document` subcategory headings.
 
 ## 2. DevOps (27 records)
 
