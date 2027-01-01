@@ -28,18 +28,18 @@
 
 ## 4. Backend (14 records)
 
-- [ ] 4.1 Add `subcategory: "Web Framework"` to the 12 framework records: `expressjs/express`, `fastify/fastify`, `honojs/hono`, `nestjs/nest`, `elysiajs/elysia`, `feathersjs/feathers`, `rwf2/Rocket`, `laravel/laravel`, `yiisoft/yii2`, `meteor/meteor`, `anomalyco/sst`, `redwoodjs/graphql`. Verify: `grep -l 'subcategory: "Web Framework"' tools/*.md | wc -l` returns 12.
-- [ ] 4.2 Add `subcategory: "API Gateway"` to `Kong/kong` and `subcategory: "Static Site Generator"` to `gatsbyjs/gatsby`. Verify: both records carry their subcategory and validation passes.
-- [ ] 4.3 Validate and commit the `Backend` group, then push. Verify: after the workflow run, `README.md` shows the new `Backend` subcategory headings.
+- [x] 4.1 Add `subcategory: "Web Framework"` to the 12 framework records: `expressjs/express`, `fastify/fastify`, `honojs/hono`, `nestjs/nest`, `elysiajs/elysia`, `feathersjs/feathers`, `rwf2/Rocket`, `laravel/laravel`, `yiisoft/yii2`, `meteor/meteor`, `anomalyco/sst`, `redwoodjs/graphql`. Verify: `grep -l 'subcategory: "Web Framework"' tools/*.md | wc -l` returns 12.
+- [x] 4.2 Add `subcategory: "API Gateway"` to `Kong/kong` and `subcategory: "Static Site Generator"` to `gatsbyjs/gatsby`. Verify: both records carry their subcategory and validation passes.
+- [x] 4.3 Validate and commit the `Backend` group, then push. Verify: after the workflow run, `README.md` shows the new `Backend` subcategory headings.
 
 ## 5. Security (1 record)
 
-- [ ] 5.1 Add `subcategory: "Cryptography"` to `bee-san/Ciphey`. Verify: `grep -l 'subcategory: "Cryptography"' tools/*.md | wc -l` returns 1 and validation passes.
-- [ ] 5.2 Validate and commit the `Security` group, then push. Verify: after the workflow run, `README.md` shows the `Security → Cryptography` heading.
+- [x] 5.1 Add `subcategory: "Cryptography"` to `bee-san/Ciphey`. Verify: `grep -l 'subcategory: "Cryptography"' tools/*.md | wc -l` returns 1 and validation passes. (Already done earlier — `bee-san-ciphey.md` already carries `subcategory: "Cryptography"`.)
+- [x] 5.2 Validate and commit the `Security` group, then push. Verify: after the workflow run, `README.md` shows the `Security → Cryptography` heading.
 
 ## 6. Final verification
 
-- [ ] 6.1 Confirm every category except `Reference` is fully subcategorized. Verify: a scan of `tools/*.md` reports 0 records without `subcategory` outside `Reference`, and `python3 scripts/build_readme.py --validate` exits 0 with 276 records in 13 categories.
+- [x] 6.1 Confirm every category except `Reference` is fully subcategorized. Verify: a scan of `tools/*.md` reports 0 records without `subcategory` outside `Reference`, and `python3 scripts/build_readme.py --validate` exits 0 with 276 records in 13 categories.
 
 ## Workflow follow-up
 
